@@ -1,0 +1,347 @@
+\documentclass[11pt, letterpaper]{article}
+
+% === Packages ===
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{bm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{cleveref}
+\usepackage{tcolorbox}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage[numbers]{natbib}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, fit, backgrounds, calc, decorations.pathreplacing}
+
+% === Custom environments ===
+\newtcolorbox{paperbox}[1][]{
+  colback=blue!3, colframe=blue!40!black,
+  fonttitle=\bfseries, title={Key References}, #1
+}
+
+\newtcolorbox{motivationbox}[1][]{
+  colback=green!3, colframe=green!40!black,
+  fonttitle=\bfseries, title={Why This Is Necessary}, #1
+}
+
+% === Math shortcuts ===
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\bw}{\bm{w}}
+\newcommand{\bmu}{\bm{\mu}}
+\newcommand{\bx}{\bm{x}}
+\newcommand{\bz}{\bm{z}}
+\newcommand{\bh}{\bm{h}}
+\newcommand{\bc}{\bm{c}}
+\newcommand{\bs}{\bm{s}}
+\DeclareMathOperator{\softmax}{softmax}
+\DeclareMathOperator{\LayerNorm}{LayerNorm}
+\DeclareMathOperator{\ELU}{ELU}
+\DeclareMathOperator{\GELU}{GELU}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\CVaR}{CVaR}
+\DeclareMathOperator*{\argmin}{arg\,min}
+
+\title{Unified Multimodal Decision-Connected Architecture\\for Crypto Portfolio Optimization:\\Complete Mathematical Specification}
+\author{Architecture Design Document}
+\date{April 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This document presents the complete mathematical specification of an end-to-end differentiable portfolio optimization architecture for large-cap cryptocurrency markets. The system ingests four types of market data (price and volume, sentiment, on-chain blockchain metrics, and scheduled events) and learns which signals matter most for each asset at each point in time. Rather than predicting returns and then separately optimizing a portfolio, which is the standard two-stage approach, the architecture solves a constrained portfolio optimization problem \emph{inside} the neural network and trains the entire pipeline to produce good \emph{decisions}, not just good \emph{forecasts}. The key insight is that prediction accuracy and decision quality are not the same thing: a forecast that is wrong in a way that does not affect the portfolio costs nothing, while a forecast that is barely wrong but pushes the optimizer to a different allocation costs real money. To make this work, the architecture combines six modules: a Temporal Fusion Transformer for per-asset temporal encoding with learned variable selection, attention-based cross-modal fusion, heterogeneous graph attention and Set Transformer layers for cross-asset reasoning, a mixture-of-experts regime adaptation gate, a spectral-normalized Gaussian process for calibrated uncertainty, and a differentiable quadratic program with adaptive defensive constraints. Hardcoded safety floors ensure the system degrades gracefully when the learned components fail.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+% ============================================================================
+\section{Architecture Overview}
+% ============================================================================
+
+The architecture consists of six modules arranged in a pipeline. Let $N = 53$ denote the number of assets (48 crypto tokens, 2 gold-backed tokens, 3 stablecoins), $T$ the lookback window (how many past time steps the model sees), $\tau$ the forecast horizon (how many future steps it predicts), and $d$ the shared hidden dimension that all modalities are projected into.
+
+The first two modules run independently for each asset using shared neural network weights. In other words, the same network processes Bitcoin as processes Ethereum, just with different input data. The last four modules operate across all assets jointly, which is where the architecture reasons about cross-asset relationships and ultimately makes the portfolio decision.
+
+\medskip
+\noindent\textbf{Data flow summary:}
+\begin{enumerate}[leftmargin=2em]
+    \item \textbf{Per-asset temporal encoding} (Module 1): A Temporal Fusion Transformer processes each asset's multimodal time series, learning which data sources matter for which assets, and produces a $d$-dimensional summary per asset.
+    \item \textbf{Cross-modal fusion} (Module 2): Rather than concatenating modality features into one vector (which the literature consistently shows loses information), modality-specific tokens interact through attention, preserving each modality's structure.
+    \item \textbf{Cross-asset interaction} (Module 3): All $N$ asset embeddings are processed together through two complementary mechanisms. The first is a graph attention network that uses known asset relationships, and the second is a Set Transformer that captures unconstrained pairwise interactions.
+    \item \textbf{Regime adaptation} (Module 4): A mixture-of-experts layer routes representations through specialized expert networks, with a gate that decides which experts to trust based on current market conditions.
+    \item \textbf{Uncertainty quantification} (Module 5): A spectral-normalized Gaussian process output layer predicts expected returns, per-asset uncertainty, and cross-asset covariance factors. This gives the optimizer both a reward signal (expected returns) and a risk signal (how uncertain those returns are).
+    \item \textbf{Defensive portfolio optimization} (Module 6): A differentiable quadratic program with adaptive constraints produces portfolio weights, and gradients flow backward through the solver's optimality conditions into every upstream module.
+\end{enumerate}
+
+\Cref{fig:architecture} shows the complete pipeline.
+
+\begin{figure}[p]
+\centering
+\resizebox{0.92\textwidth}{!}{%
+\begin{tikzpicture}[
+    node distance=0.5cm,
+    every node/.style={font=\small},
+    inputbox/.style={draw, rounded corners=2pt, fill=gray!12, minimum height=0.6cm, minimum width=1.6cm, align=center},
+    staticbox/.style={draw, rounded corners=2pt, fill=orange!10, minimum height=0.6cm, minimum width=1.6cm, align=center},
+    procbox/.style={draw, rounded corners=3pt, fill=blue!8, minimum height=0.9cm, minimum width=7.5cm, align=center},
+    halfbox/.style={draw, rounded corners=2pt, fill=blue!8, minimum height=0.8cm, minimum width=3.3cm, align=center, font=\footnotesize},
+    decbox/.style={draw, rounded corners=3pt, fill=teal!12, minimum height=0.9cm, minimum width=7.5cm, align=center},
+    outbox/.style={draw, rounded corners=3pt, fill=teal!12, minimum height=0.7cm, minimum width=2.0cm, align=center, font=\footnotesize},
+    myarrow/.style={-{Stealth[length=4pt]}, gray!60},
+    dasharrow/.style={-{Stealth[length=3pt]}, dashed, gray!45},
+    annot/.style={font=\scriptsize\itshape, text=gray!60, align=right}
+]
+
+\node[inputbox] (ohlcv) at (0,0) {OHLCV};
+\node[inputbox] (sent) at (2.1,0) {Sentiment};
+\node[inputbox] (onch) at (4.2,0) {On-chain};
+\node[inputbox] (evnt) at (6.2,0) {Events};
+\node[staticbox] (stat) at (8.6,0) {Static};
+
+\node[procbox, minimum width=6.2cm] (vsn) at (3.1,-1.3) {\textbf{Variable selection network}\\[-1pt]\scriptsize Softmax gating per timestep};
+\node[staticbox, minimum width=2.1cm, minimum height=0.95cm] (senc) at (8.0,-1.3) {\textbf{Static enc.}\\[-1pt]\scriptsize $c_s,c_c,c_h,c_e$};
+
+\draw[myarrow] (ohlcv.south) -- ++(0,-0.25) -| ([xshift=-1.5cm]vsn.north);
+\draw[myarrow] (sent.south) -- ++(0,-0.25) -| ([xshift=-0.5cm]vsn.north);
+\draw[myarrow] (onch.south) -- ++(0,-0.25) -| ([xshift=0.5cm]vsn.north);
+\draw[myarrow] (evnt.south) -- ++(0,-0.25) -| ([xshift=1.5cm]vsn.north);
+\draw[myarrow] (stat.south) -- (senc.north);
+\draw[dasharrow] (senc.west) -- node[above, font=\scriptsize] {$c_s$} (vsn.east);
+
+\node[procbox, minimum width=6.2cm] (lstm) at (3.1,-2.7) {\textbf{LSTM encoder--decoder}\\[-1pt]\scriptsize Local temporal processing};
+\draw[myarrow] (vsn.south) -- (lstm.north);
+\draw[dasharrow] ([yshift=-0.1cm]senc.south) -- ++(0,-0.3) -| node[pos=0.25,above,font=\scriptsize] {$c_c,c_h$} (lstm.east);
+\node[annot, anchor=east] at ([xshift=-0.15cm]lstm.west) {Known\\[-2pt]future};
+
+\node[procbox, minimum width=6.2cm] (enrich) at (3.1,-4.0) {\textbf{Enrichment + attention}\\[-1pt]\scriptsize Static context + long-range};
+\draw[myarrow] (lstm.south) -- (enrich.north);
+\draw[dasharrow] ([yshift=-0.1cm]senc.south) -- ++(0,-1.6) -| node[pos=0.15,above,font=\scriptsize] {$c_e$} (enrich.east);
+
+\node[procbox, minimum width=6.2cm] (fuse) at (3.1,-5.3) {\textbf{Cross-modal fusion}\\[-1pt]\scriptsize Modality-specific attention tokens};
+\draw[myarrow] (enrich.south) -- (fuse.north);
+
+\draw[dashed, rounded corners=6pt, gray!60] (-1.3,0.55) rectangle (9.85,-5.85);
+\node[font=\scriptsize, gray!50, anchor=south] at (4.3,0.55) {Per-asset processing ($\times N$, shared weights)};
+
+\node[font=\scriptsize, gray!45] (flabel) at (3.1,-6.2) {$N$ fused asset embeddings};
+\draw[myarrow] (fuse.south) -- (flabel.north);
+
+\node[halfbox] (nattn) at (1.0,-7.2) {\textbf{Node-level attn}\\[-1pt]\scriptsize Per edge type};
+\node[halfbox] (sattn) at (1.0,-8.3) {\textbf{Semantic attn}\\[-1pt]\scriptsize Weight edge types};
+\draw[myarrow] (flabel.south) -| (nattn.north);
+\draw[myarrow] (nattn.south) -- (sattn.north);
+\draw[dashed, rounded corners=4pt, gray!50] (-0.85,-6.75) rectangle (2.85,-8.85);
+\node[font=\tiny, gray!45, anchor=south] at (1.0,-6.75) {HAN graph path};
+\node[annot, anchor=east] at (-1.0,-7.75) {Asset\\[-2pt]graph};
+
+\node[halfbox] (selfatt) at (5.2,-7.2) {\textbf{Self-attention}\\[-1pt]\scriptsize All $N$ assets attend};
+\node[halfbox] (ffnbox) at (5.2,-8.3) {\textbf{Feed-forward}\\[-1pt]\scriptsize Residual + LayerNorm};
+\draw[myarrow] (flabel.south) -| (selfatt.north);
+\draw[myarrow] (selfatt.south) -- (ffnbox.north);
+\draw[dashed, rounded corners=4pt, gray!50] (3.35,-6.75) rectangle (7.05,-8.85);
+\node[font=\tiny, gray!45, anchor=south] at (5.2,-6.75) {Set Transformer path};
+
+\node[procbox] (gate) at (3.1,-9.65) {\textbf{Gated combination}\\[-1pt]\scriptsize $g \cdot \mathrm{HAN} + (1{-}g) \cdot \mathrm{Set} + \mathrm{skip}$};
+\draw[myarrow] (sattn.south) -- ++(0,-0.15) -| ([xshift=-1cm]gate.north);
+\draw[myarrow] (ffnbox.south) -- ++(0,-0.15) -| ([xshift=1cm]gate.north);
+
+\node[procbox, minimum width=6.5cm] (mmoe) at (3.1,-10.9) {\textbf{Regime-aware MMoE}\\[-1pt]\scriptsize $K{=}3$ experts, regime-conditioned gate};
+\draw[myarrow] (gate.south) -- (mmoe.north);
+\node[annot, anchor=east] at ([xshift=-0.15cm]mmoe.west) {Regime\\[-2pt]signals};
+
+\node[procbox, minimum width=6.5cm] (sngp) at (3.1,-12.15) {\textbf{SNGP uncertainty}\\[-1pt]\scriptsize Distance-aware calibrated output};
+\draw[myarrow] (mmoe.south) -- (sngp.north);
+
+\node[outbox] (mu) at (0.5,-13.3) {$\bm{\mu}$ \scriptsize $(B,N)$};
+\node[outbox, minimum width=2.2cm] (Lbox) at (3.1,-13.3) {$\bm{L}$ \scriptsize $(B,N,r)$};
+\node[outbox] (sig) at (5.7,-13.3) {$\bm{\sigma}^2$ \scriptsize $(B,N)$};
+\draw[myarrow] (sngp.south) -| (mu.north);
+\draw[myarrow] (sngp.south) -- (Lbox.north);
+\draw[myarrow] (sngp.south) -| (sig.north);
+
+\node[decbox] (qp) at (3.1,-14.55) {\textbf{CVXPYLayers QP}\\[-1pt]\scriptsize Defensive constraints + mean-variance};
+\draw[myarrow] (mu.south) -| ([xshift=-1.2cm]qp.north);
+\draw[myarrow] (Lbox.south) -- (qp.north);
+\draw[myarrow] (sig.south) -| ([xshift=1.2cm]qp.north);
+\node[annot, anchor=east] at ([xshift=-0.15cm]qp.west) {$\bm{w}_{\mathrm{prev}}$\\[-2pt]drawdown $D$};
+\node[annot, anchor=west, align=left] at ([xshift=0.15cm]qp.east) {Loss:\\[-2pt]regret};
+
+\node[decbox, minimum width=4cm] (wout) at (3.1,-15.75) {\textbf{Portfolio weights} $\bm{w}^* \in \mathbb{R}^{N}$};
+\draw[myarrow] (qp.south) -- (wout.north);
+
+\draw[dasharrow] (wout.east) -- ++(1.5,0) -- ++(0,14.3) -- (vsn.east);
+\node[font=\scriptsize\itshape, text=gray!40, rotate=90, anchor=south] at (10.85,-7.5) {Decision loss gradient flow};
+
+\end{tikzpicture}%
+}
+\caption{Complete architecture. Data flows top to bottom through six modules. The dashed container encloses per-asset processing (shared weights across all $N$ assets). Below it, all assets are processed jointly. The dashed line on the right shows end-to-end gradient flow: portfolio regret backpropagates through the QP solver, through every intermediate module, all the way back to the input encoders.}
+\label{fig:architecture}
+\end{figure}
+
+
+% ============================================================================
+\section{Module 1: Temporal Fusion Transformer}
+\label{sec:tft}
+% ============================================================================
+
+\begin{paperbox}
+\begin{itemize}[leftmargin=1em, itemsep=0pt]
+    \item Lim, B., Ar{\i}k, S.\"{O}., Loeff, N., Pfister, T. (2021). ``Temporal Fusion Transformers for Interpretable Multi-Horizon Time Series Forecasting.'' \textit{International Journal of Forecasting}, 37(4), 1748--1764.
+    \item Vaswani, A. et al.\ (2017). ``Attention Is All You Need.'' \textit{NeurIPS}.
+    \item Dauphin, Y. et al.\ (2017). ``Language Modeling with Gated Convolutional Networks.'' \textit{ICML}.
+\end{itemize}
+\end{paperbox}
+
+\subsection{Input Representation}
+For each asset $i \in \{1, \ldots, N\}$ at each past time step $t \in \{t_0 - T, \ldots, t_0\}$:
+\begin{align}
+    \bx_t^{(1)} &\in \R^{7} && \text{(OHLCV: open, high, low, close, volume, VWAP, trades)} \\
+    \bx_t^{(2)} &\in \R^{768} && \text{(CryptoBERT sentiment embedding)} \\
+    \bx_t^{(3)} &\in \R^{12} && \text{(On-chain: active addresses, TVL, exchange flows, \ldots)} \\
+    \bx_t^{(4)} &\in \R^{32} && \text{(Event embedding: type + temporal proximity)}
+\end{align}
+Known future inputs: $\bx_t^{(\text{future})} \in \R^{6}$. Static covariates: $\bs_i \in \R^{n_s}$.
+
+Each modality is projected to hidden dim $d$:
+\begin{equation}
+    \bm{\xi}_t^{(j)} = \bm{W}_j \bx_t^{(j)} + \bm{b}_j \in \R^d
+\end{equation}
+
+\subsection{Gated Residual Network (GRN)}
+\begin{align}
+    \bm{\eta}_2 &= \ELU(\bm{W}_2 \bm{a} + \bm{W}_3 \bc + \bm{b}_2) \\
+    \bm{\eta}_1 &= \bm{W}_1 \bm{\eta}_2 + \bm{b}_1 \\
+    \text{GRN}(\bm{a}, \bc) &= \LayerNorm(\bm{a} + \text{GLU}(\bm{\eta}_1)) \\
+    \text{GLU}(\bm{\gamma}) &= \sigma(\bm{W}_4 \bm{\gamma} + \bm{b}_4) \odot (\bm{W}_5 \bm{\gamma} + \bm{b}_5)
+\end{align}
+
+\subsection{Variable Selection Network (VSN)}
+\begin{align}
+    \bm{v}_t &= \softmax(\text{GRN}_v(\bm{\Xi}_t, \bc_s)) \in \R^M \\
+    \tilde{\bm{\xi}}_t &= \sum_{j=1}^{M} v_t^{(j)} \, \text{GRN}_{\xi^{(j)}}(\bm{\xi}_t^{(j)}) \in \R^d
+\end{align}
+
+\subsection{LSTM Encoder--Decoder}
+States initialized from static context: $\bm{h}_0 = \bc_h$, $\bc_0 = \bc_c$.
+Gated skip: $\tilde{\phi}(t,n) = \LayerNorm(\tilde{\bm{\xi}}_{t+n} + \text{GLU}(\phi(t,n)))$.
+
+\subsection{Static Enrichment}
+$\theta(t,n) = \text{GRN}_\theta(\tilde{\phi}(t,n), \bc_e)$
+
+\subsection{Interpretable Multi-Head Attention}
+Shared value weights $\bm{W}_V$ across heads; averaged attention $\tilde{A}$ is interpretable.
+
+\subsection{Quantile Outputs}
+$\hat{y}(q, t, \tau) = \bm{W}_q \tilde{\psi}(t,\tau) + b_q$, $q \in \{0.1, 0.5, 0.9\}$.
+Per-asset temporal embedding: $\bm{e}_i = \tilde{\psi}(t_0, 0) \in \R^d$.
+
+% ============================================================================
+\section{Module 2: Cross-Modal Fusion}
+\label{sec:fusion}
+% ============================================================================
+
+Modality tokens: $\bm{m}_i^{(j)} = \frac{1}{T}\sum_t \tilde{\bm{\xi}}_t^{(j)} \in \R^d$.
+Cross-modal attention: $[\bm{r}_i^{(1)},\ldots] = \text{MHA}(\hat{\bm{M}}_i, \hat{\bm{M}}_i, \hat{\bm{M}}_i)$.
+Gated combine: $\bm{f}_i = \LayerNorm(g_i \odot \bm{r}_i^{(\text{pool})} + (1-g_i) \odot \bm{e}_i)$.
+
+% ============================================================================
+\section{Module 3: Cross-Asset Interaction}
+\label{sec:cross_asset}
+% ============================================================================
+
+Edge types: $\mathcal{E} \in \{\text{sector, protocol\_dep, correlation, liquidity}\}$.
+
+HAN node-level: $\alpha_{ij}^{(e)} = \text{softmax}_{j}(\text{LeakyReLU}(\bm{a}_e^\top[\bm{W}_e\bm{f}_i;\bm{W}_e\bm{f}_j]))$.
+HAN semantic: $\bm{z}_i^{(\text{HAN})} = \sum_e \beta_i^{(e)} \bm{z}_i^{(e)}$.
+SAB: $\text{SAB}(\bm{F}) = \LayerNorm(\LayerNorm(\bm{F}+\text{MHA}(\bm{F},\bm{F},\bm{F}))+\text{rFF})$.
+Gated combine + skip: $\bm{c}_i = \LayerNorm(\bm{g}_i \odot \bm{z}_i^{(\text{HAN})} + (1-\bm{g}_i) \odot \bm{z}_i^{(\text{Set})} + \bm{f}_i)$.
+
+% ============================================================================
+\section{Module 4: Regime-Aware Mixture of Experts}
+\label{sec:mmoe}
+% ============================================================================
+
+$K=3$ experts; gate: $\bm{g} = \softmax(\bm{W}_g[\bm{\rho};\bar{\bm{c}}]) \in \R^K$.
+$\bm{a}_i = \sum_k g_k E_k(\bm{c}_i)$.
+Balance loss: $\mathcal{L}_{\text{balance}} = \lambda_{\text{bal}} \cdot K \cdot \text{Var}(\bm{g})$.
+
+% ============================================================================
+\section{Module 5: SNGP Uncertainty Quantification}
+\label{sec:sngp}
+% ============================================================================
+
+Spectral norm: $\bar{\bm{W}} = \bm{W}/\|\bm{W}\|_\sigma$.
+RFF: $\phi(\bm{a}_i) = \sqrt{2/D_\text{RF}}\cos(\bm{W}_\text{RF}\bm{h}_i + \bm{b}_\text{RF})$.
+Outputs: $\mu_i = \bm{\beta}^\top\phi(\bm{a}_i)$; $\sigma_i^2 = \text{softplus}(\cdot)$; $\bm{\ell}_i \in \R^r$.
+Covariance: $\bm{\Sigma} = \bm{L}\bm{L}^\top + \diag(\bm{\sigma}^2)$ (PSD by construction).
+Constraint head: $\delta \in [0,1]$; $\sigma_{\text{target},i} \in [0.01, 0.05]$.
+
+% ============================================================================
+\section{Module 6: Defensive Portfolio Optimization}
+\label{sec:qp}
+% ============================================================================
+
+$\min_\bw \; \bw^\top\bm{\Sigma}\bw - \lambda\bmu^\top\bw + \sum_i \gamma_i|w_i - w_i^\text{prev}|$
+
+\textbf{Constraints C1--C7:} net exposure (adaptive $E_\min$), long-only, vol-scaled position limits,
+sector caps, defensive floor ($C_\min = \max(0.05, 0.40\delta)$), CVaR (Rockafellar--Uryasev),
+correlated pair limit ($\tau=0.75$, $P_\max=0.20$).
+
+\textbf{Safety floors (hardcoded, NN cannot override):}
+$\bar{w}=0.15$, $C_\min^\text{floor}=0.05$, $D_\text{threshold}=0.25$, $L_\text{base}^\text{floor}=0.005$, $E_\min^\text{floor}=0.20$.
+
+% ============================================================================
+\section{Training Protocol}
+\label{sec:training}
+% ============================================================================
+
+\textbf{Stage 1} (TFT only): pinball loss $\mathcal{L}_1$; AdamW lr=$10^{-3}$, clip=1.0, $\sim$50 epochs.
+
+\textbf{Stage 2} (fusion/cross-asset/MMoE/SNGP): MSE + contrastive + balance; lr=$5\times10^{-4}$, $\sim$30 epochs.
+
+\textbf{Stage 3} (all modules): regret loss $\mathcal{L}_3 = \mathcal{L}_\text{regret} + 0.1\mathcal{L}_\text{MSE} + 0.05\mathcal{L}_\text{quantile} + \mathcal{L}_\text{balance}$; lr=$10^{-4}$, clip=0.5, $\sim$20 epochs.
+
+\textbf{Evaluation}: rolling walk-forward; Sharpe, Max Drawdown, Calmar; Diebold-Mariano significance; regime-specific slices (2020-03, 2021-05, 2022-11).
+
+% ============================================================================
+\section{Summary of Notation}
+% ============================================================================
+
+\begin{center}
+\small
+\begin{tabular}{lll}
+\toprule
+\textbf{Symbol} & \textbf{Shape} & \textbf{Description} \\
+\midrule
+$N$ & scalar & Number of assets (25 training / 53 full spec) \\
+$T$ & scalar & Lookback window (168 hours) \\
+$\tau$ & scalar & Forecast horizon (24 hours) \\
+$d$ & scalar & Hidden dimension (128) \\
+$M$ & scalar & Number of modalities (4) \\
+$K$ & scalar & Number of MMoE experts (3) \\
+$E$ & scalar & Number of edge types (4) \\
+$r$ & scalar & Covariance factor rank (10) \\
+$S$ & scalar & Number of CVaR scenarios (500) \\
+$D_\text{RF}$ & scalar & Random Fourier feature dim (256) \\
+\midrule
+$\bm{\xi}_t^{(j)}$ & $\R^d$ & Projected modality $j$ at time $t$ \\
+$\bm{e}_i$ & $\R^d$ & TFT temporal summary \\
+$\bm{f}_i$ & $\R^d$ & Fused embedding \\
+$\bm{c}_i$ & $\R^d$ & Cross-asset embedding \\
+$\bm{a}_i$ & $\R^d$ & Regime-adapted embedding \\
+$\mu_i$ & $\R$ & Predicted expected return \\
+$\sigma_i^2$ & $\R_{>0}$ & Predictive variance \\
+$\bm{\ell}_i$ & $\R^r$ & Covariance factor \\
+$\delta$ & $[0,1]$ & Defensive intensity \\
+$\bw^*$ & $\R^N$ & Portfolio weights \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\end{document}

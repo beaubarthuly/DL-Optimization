@@ -1,0 +1,24 @@
+# Top-level config — composes all sub-configs.
+# Override any key via CLI: python scripts/run_04_stage1_tft.py model.d=256
+
+defaults:
+  - model: model
+  - data: data
+  - training: training
+  - constraints: constraints
+  - universe: ???          # REQUIRED: set via CLI, e.g. ++universe=tiny_synthetic
+  - compute: single_gpu    # Options: tiny | single_gpu | multi_gpu
+
+# Global
+seed: 42
+project_name: mdca
+run_name: ???              # set per experiment
+
+# Paths (relative to repo root)
+paths:
+  data_raw: data/raw
+  data_interim: data/interim
+  data_processed: data/processed
+  checkpoints: checkpoints
+  logs: logs
+  results: results

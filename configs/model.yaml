@@ -1,0 +1,37 @@
+# Model architecture hyperparameters.
+# N comes from the universe config — NOT set here.
+
+# Shared hidden dimension (all modalities project to this)
+d: 128
+
+# Lookback window and forecast horizon (hours)
+T: 168   # 7 days of hourly data
+tau: 24  # predict next 24 hours
+
+# Modalities
+M: 4     # OHLCV, Sentiment, On-chain, Events
+
+# Input feature dimensions per modality (eqs 1-4 in §2.1)
+dim_ohlcv: 7
+dim_sentiment: 768
+dim_onchain: 12
+dim_events: 32
+dim_future: 6    # known future covariates
+dim_static: 16   # n_s (set to actual value when universe is known)
+
+# TFT (Module 1)
+tft:
+  n_heads: 4
+  dropout: 0.1
+  quantiles: [0.1, 0.5, 0.9]
+
+# MMoE (Module 4)
+K: 3     # number of experts
+d_regime: 8   # dimension of observable regime feature vector ρ
+
+# SNGP (Module 5)
+D_RF: 256        # random Fourier feature dimension
+r: 10            # covariance factor rank
+
+# Number of CVaR scenarios
+S: 500

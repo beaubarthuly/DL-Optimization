@@ -1,0 +1,65 @@
+# Universe configuration template.
+# Copy this to prod.yaml (or any name) and fill in your asset list.
+# Reference: docs/data_collection.pdf §1 for the 25-asset training universe.
+#
+# Usage: python scripts/run_04_stage1_tft.py ++universe=prod
+
+assets:
+  # List of asset ticker symbols in a consistent order.
+  # N = len(assets) is derived automatically — do NOT hardcode N.
+  - EXAMPLE_BTC
+  - EXAMPLE_ETH
+  # ... add all assets here
+
+# Sector membership — every asset must appear in exactly one sector.
+# Sectors must match the keys in configs/constraints.yaml sector_caps.
+sectors:
+  L1: [EXAMPLE_BTC, EXAMPLE_ETH]
+  L2: []
+  DeFi: []
+  Meme: []
+  Gold: []
+  Stable: []
+  Infra: []
+  Payments: []
+  Exchange: []
+
+# Defensive set D (eq 65 in §7.3) — must be a subset of assets
+defensive_set: []  # e.g. [PAXG, XAUT, DAI]
+
+# Per-asset transaction costs γ_i (fraction, e.g. 0.001 = 10bps)
+transaction_costs:
+  EXAMPLE_BTC: 0.0005
+  EXAMPLE_ETH: 0.0006
+
+# Heterogeneous graph edges for Module 3 (§4.1)
+# Edge type: sector (auto-derived from sectors above)
+# Edge type: protocol_dep (manual — which L2s depend on which L1s, etc.)
+# Edge type: correlation (computed from data in run_03_build_graph.py)
+# Edge type: liquidity (manual — pairs sharing significant liquidity pools)
+graph:
+  protocol_deps:
+    # Example: - [child_asset, parent_asset]
+    - []
+  liquidity_pairs:
+    # Example: - [ASSET_A, ASSET_B]
+    - []
+
+# Static covariates per asset (s_i vector)
+# Each asset maps to a dict of categorical/binary features.
+# These are one-hot-encoded in src/data/universe.py → dim_static
+static_features:
+  EXAMPLE_BTC:
+    chain_type: L1
+    sector: L1
+    consensus: PoW
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+
+# Data source overrides (optional — defaults to Binance USDT pair)
+data_sources:
+  EXAMPLE_BTC:
+    ohlcv: binance        # binance | kraken
+    sentiment_subreddit: "Bitcoin"
+    onchain: santiment    # santiment | glassnode | defillama | none

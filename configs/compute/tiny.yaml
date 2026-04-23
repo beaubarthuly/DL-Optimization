@@ -1,0 +1,23 @@
+# Compute profile: CPU / laptop — for local iteration and CI.
+# Override model dims are intentionally small here to keep tests fast.
+
+accelerator: cpu
+devices: 1
+precision: "32-true"
+strategy: auto
+
+# Batch sizes per stage
+batch_size:
+  stage1: 4
+  stage2: 4
+  stage3: 2
+
+num_workers: 0      # no multiprocessing on laptop
+
+# Reduce model for local testing (uncomment to also shrink dims)
+# model:
+#   d: 32
+#   T: 16
+#   tau: 4
+#   D_RF: 32
+#   S: 20

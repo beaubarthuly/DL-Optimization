@@ -1,0 +1,20 @@
+# Compute profile: single high-end GPU (A100 / H100 / 4090).
+# Default profile for run_all.sh.
+
+accelerator: gpu
+devices: 1
+precision: "bf16-mixed"
+strategy: auto
+
+batch_size:
+  stage1: 64
+  stage2: 32
+  stage3: 16
+
+num_workers: 8
+
+# Gradient accumulation to simulate larger batches
+accumulate_grad_batches:
+  stage1: 1
+  stage2: 2
+  stage3: 4

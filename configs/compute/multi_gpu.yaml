@@ -1,0 +1,22 @@
+# Compute profile: multi-GPU DDP (4–8 × A100/H100).
+# Use when outsourced compute is available.
+
+accelerator: gpu
+devices: -1           # use all visible GPUs
+precision: "bf16-mixed"
+strategy: ddp
+
+batch_size:
+  stage1: 256         # global batch = per_gpu_batch × n_gpus
+  stage2: 128
+  stage3: 64
+
+num_workers: 16
+
+accumulate_grad_batches:
+  stage1: 1
+  stage2: 1
+  stage3: 2
+
+# Sync batch norm across GPUs
+sync_batchnorm: true

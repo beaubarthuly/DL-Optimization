@@ -1,0 +1,33 @@
+# Per-stage training hyperparameters (§8 of the architecture spec).
+
+stage1:
+  # TFT temporal pretraining (§8.1)
+  max_epochs: 50
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  optimizer: adamw
+  scheduler: cosine           # cosine annealing over stage epochs
+  patience: 10                # early stopping on val quantile loss
+
+stage2:
+  # Fusion + cross-asset + MMoE + SNGP (§8.2)
+  max_epochs: 30
+  lr: 5.0e-4
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  optimizer: adamw
+  lambda_contrastive: 0.1     # λ_c in eq 74
+  lambda_balance: 0.01        # λ_bal in eq 49
+
+stage3:
+  # Decision-focused fine-tuning (§8.3)
+  max_epochs: 20
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  grad_clip: 0.5
+  optimizer: adamw
+  # Stabilization weights in eq 77
+  lambda_mse: 0.1
+  lambda_quantile: 0.05
+  lambda_balance: 0.01

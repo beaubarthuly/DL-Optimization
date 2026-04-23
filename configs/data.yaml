@@ -1,0 +1,30 @@
+# Data pipeline configuration.
+# Asset universe is in configs/universe/ — NOT here.
+
+# Temporal coverage for training data
+date_start: "2020-01-01"   # adjust to actual data availability
+date_end: "2025-12-31"
+
+# Walk-forward backtest split
+backtest:
+  n_folds: 5
+  train_years: 2.0
+  val_months: 3
+  test_months: 3
+
+# Preprocessing
+normalize:
+  ohlcv: log_returns          # log-return for prices, z-score for volume
+  sentiment: z_score          # already 768-dim embeddings, z-score each dim
+  onchain: robust_scaler      # resistant to on-chain outliers
+  events: pass                # already encoded as proximity float + type embedding
+
+# Missing data handling
+missing:
+  ohlcv: forward_fill         # exchange downtime
+  sentiment: zero             # no text → zeroed token (masked in attention)
+  onchain: forward_fill       # daily resolution upsampled to hourly
+  events: zero                # no event → zero proximity
+
+# Parquet output schema
+parquet_compression: snappy

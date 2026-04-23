@@ -1,0 +1,34 @@
+# Constraint configuration for Module 6 (§7).
+#
+# IMPORTANT: The five safety FLOORS are NOT here — they are Final constants in
+# src/modules/optimization/safety_floors.py and cannot be overridden by config.
+# This file only contains ADAPTIVE caps that the NN interacts with.
+
+# C4: Sector exposure limits (fraction of total portfolio)
+sector_caps:
+  L1: 0.40
+  L2: 0.30
+  DeFi: 0.35
+  Meme: 0.20
+  Gold: 0.30
+  Stable: 0.30
+  Infra: 0.30
+  Payments: 0.25
+  Exchange: 0.15
+
+# C7: Correlated pair concentration
+corr_pair_threshold: 0.75    # τ in eq 70
+corr_pair_max: 0.20          # P_max in eq 70
+
+# C6: CVaR parameters
+cvar_alpha: 0.05             # tail probability (5% worst scenarios)
+
+# C3: Base position limit (before defensive scaling)
+max_position: 0.15           # w̄ — this IS a hardcoded floor, mirrored in safety_floors.py
+
+# Transaction cost model: per-asset γ_i
+# These are overridden per-asset in the universe config
+default_transaction_cost: 0.001   # 10bps default spread
+
+# Mean-variance trade-off
+risk_aversion: 1.0           # λ in objective eq 59

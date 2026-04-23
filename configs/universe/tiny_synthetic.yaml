@@ -1,0 +1,63 @@
+# Tiny synthetic universe for smoke tests (N=4).
+# Used by: pytest tests/test_shapes.py, tests/test_e2e_tiny.py
+# Do NOT use for real training.
+
+assets:
+  - SYNTH_A   # mock L1
+  - SYNTH_B   # mock DeFi
+  - SYNTH_C   # mock Meme (sentiment-heavy)
+  - SYNTH_D   # mock Gold (defensive)
+
+sectors:
+  L1: [SYNTH_A]
+  L2: []
+  DeFi: [SYNTH_B]
+  Meme: [SYNTH_C]
+  Gold: [SYNTH_D]
+  Stable: []
+  Infra: []
+  Payments: []
+  Exchange: []
+
+defensive_set: [SYNTH_D]
+
+transaction_costs:
+  SYNTH_A: 0.001
+  SYNTH_B: 0.002
+  SYNTH_C: 0.003
+  SYNTH_D: 0.0005
+
+graph:
+  protocol_deps: []
+  liquidity_pairs:
+    - [SYNTH_A, SYNTH_B]
+
+static_features:
+  SYNTH_A:
+    chain_type: L1
+    sector: L1
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  SYNTH_B:
+    chain_type: EVM
+    sector: DeFi
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  SYNTH_C:
+    chain_type: EVM
+    sector: Meme
+    consensus: PoS
+    is_meme: true
+    is_stablecoin: false
+    is_gold: false
+  SYNTH_D:
+    chain_type: ERC20
+    sector: Gold
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: true
