@@ -1,0 +1,276 @@
+asset,feature_num,feature_name,source,available,frequency,notes
+btc,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+btc,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+btc,3,Exchange inflow,CoinMetrics,True,daily,FlowInExUSD confirmed
+btc,4,Exchange outflow,CoinMetrics,True,daily,FlowOutExUSD confirmed
+btc,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+btc,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+btc,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+btc,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+btc,10,Supply on exchanges,CoinMetrics,True,daily,SplyExNtv confirmed
+btc,11,TVL,N/A,False,—,non-DeFi asset
+btc,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+eth,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+eth,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+eth,3,Exchange inflow,CoinMetrics,True,daily,FlowInExUSD confirmed
+eth,4,Exchange outflow,CoinMetrics,True,daily,FlowOutExUSD confirmed
+eth,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+eth,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+eth,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+eth,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+eth,10,Supply on exchanges,CoinMetrics,True,daily,SplyExNtv confirmed
+eth,11,TVL,N/A,False,—,non-DeFi asset
+eth,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+sol,1,Active addresses,BitInfoCharts,True,daily,activeaddresses slug
+sol,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+sol,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+sol,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+sol,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+sol,6,MVRV ratio,mask,False,—,not in CM community catalog
+sol,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+sol,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+sol,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+sol,11,TVL,N/A,False,—,non-DeFi asset
+sol,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+ada,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+ada,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+ada,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+ada,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+ada,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+ada,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+ada,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+ada,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+ada,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+ada,11,TVL,N/A,False,—,non-DeFi asset
+ada,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+avax,1,Active addresses,BitInfoCharts,True,daily,activeaddresses slug
+avax,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+avax,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+avax,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+avax,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+avax,6,MVRV ratio,mask,False,—,not in CM community catalog
+avax,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+avax,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+avax,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+avax,11,TVL,N/A,False,—,non-DeFi asset
+avax,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+dot,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+dot,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+dot,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+dot,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+dot,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+dot,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+dot,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+dot,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+dot,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+dot,11,TVL,N/A,False,—,non-DeFi asset
+dot,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+atom,1,Active addresses,BitInfoCharts,True,daily,activeaddresses slug
+atom,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+atom,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+atom,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+atom,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+atom,6,MVRV ratio,mask,False,—,not in CM community catalog
+atom,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+atom,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+atom,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+atom,11,TVL,N/A,False,—,non-DeFi asset
+atom,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+doge,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+doge,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+doge,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+doge,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+doge,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+doge,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+doge,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+doge,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+doge,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+doge,11,TVL,N/A,False,—,non-DeFi asset
+doge,12,Dev activity,mask,False,—,no meaningful dev activity
+shib,1,Active addresses,mask,False,—,not on CM community or BIC
+shib,2,Transaction volume USD,Dune SQL,True,daily,erc20 transfer × price join
+shib,3,Exchange inflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+shib,4,Exchange outflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+shib,5,Network growth,mask,False,—,not on BIC; CM AdrNewCnt paywalled
+shib,6,MVRV ratio,mask,False,—,not in CM community catalog
+shib,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+shib,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+shib,10,Supply on exchanges,reconstructed,True,daily,"cumsum(F3-F4), zero intercept"
+shib,11,TVL,N/A,False,—,non-DeFi asset
+shib,12,Dev activity,mask,False,—,no meaningful dev activity
+pepe,1,Active addresses,mask,False,—,not on CM community or BIC
+pepe,2,Transaction volume USD,Dune SQL,True,daily,erc20 transfer × price join
+pepe,3,Exchange inflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+pepe,4,Exchange outflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+pepe,5,Network growth,mask,False,—,not on BIC; CM AdrNewCnt paywalled
+pepe,6,MVRV ratio,mask,False,—,not in CM community catalog
+pepe,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+pepe,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+pepe,10,Supply on exchanges,reconstructed,True,daily,"cumsum(F3-F4), zero intercept"
+pepe,11,TVL,N/A,False,—,non-DeFi asset
+pepe,12,Dev activity,mask,False,—,no meaningful dev activity
+uni,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+uni,2,Transaction volume USD,Dune SQL,True,daily,erc20 transfer × price join
+uni,3,Exchange inflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+uni,4,Exchange outflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+uni,5,Network growth,mask,False,—,not on BIC; CM AdrNewCnt paywalled
+uni,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+uni,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+uni,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+uni,10,Supply on exchanges,reconstructed,True,daily,"cumsum(F3-F4), zero intercept"
+uni,11,TVL,DefiLlama,True,daily,confirmed 2732 rows to 2026
+uni,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+aave,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+aave,2,Transaction volume USD,Dune SQL,True,daily,erc20 transfer × price join
+aave,3,Exchange inflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+aave,4,Exchange outflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+aave,5,Network growth,mask,False,—,not on BIC; CM AdrNewCnt paywalled
+aave,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+aave,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+aave,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+aave,10,Supply on exchanges,reconstructed,True,daily,"cumsum(F3-F4), zero intercept"
+aave,11,TVL,DefiLlama,True,daily,confirmed 2732 rows to 2026
+aave,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+mkr,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+mkr,2,Transaction volume USD,Dune SQL,True,daily,erc20 transfer × price join
+mkr,3,Exchange inflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+mkr,4,Exchange outflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+mkr,5,Network growth,mask,False,—,not on BIC; CM AdrNewCnt paywalled
+mkr,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+mkr,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+mkr,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+mkr,10,Supply on exchanges,reconstructed,True,daily,"cumsum(F3-F4), zero intercept"
+mkr,11,TVL,DefiLlama,True,daily,confirmed 2732 rows to 2026
+mkr,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+crv,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+crv,2,Transaction volume USD,Dune SQL,True,daily,erc20 transfer × price join
+crv,3,Exchange inflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+crv,4,Exchange outflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+crv,5,Network growth,mask,False,—,not on BIC; CM AdrNewCnt paywalled
+crv,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+crv,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+crv,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+crv,10,Supply on exchanges,reconstructed,True,daily,"cumsum(F3-F4), zero intercept"
+crv,11,TVL,DefiLlama,True,daily,confirmed 2732 rows to 2026
+crv,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+ldo,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+ldo,2,Transaction volume USD,Dune SQL,True,daily,erc20 transfer × price join
+ldo,3,Exchange inflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+ldo,4,Exchange outflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+ldo,5,Network growth,mask,False,—,not on BIC; CM AdrNewCnt paywalled
+ldo,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+ldo,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+ldo,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+ldo,10,Supply on exchanges,reconstructed,True,daily,"cumsum(F3-F4), zero intercept"
+ldo,11,TVL,DefiLlama,True,daily,confirmed 2732 rows to 2026
+ldo,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+link,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+link,2,Transaction volume USD,Dune SQL,True,daily,erc20 transfer × price join
+link,3,Exchange inflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+link,4,Exchange outflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+link,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+link,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+link,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+link,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+link,10,Supply on exchanges,reconstructed,True,daily,"cumsum(F3-F4), zero intercept"
+link,11,TVL,N/A,False,—,non-DeFi asset
+link,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+grt,1,Active addresses,mask,False,—,not on CM community or BIC
+grt,2,Transaction volume USD,Dune SQL,True,daily,erc20 transfer × price join
+grt,3,Exchange inflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+grt,4,Exchange outflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+grt,5,Network growth,mask,False,—,not on BIC; CM AdrNewCnt paywalled
+grt,6,MVRV ratio,mask,False,—,not in CM community catalog
+grt,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+grt,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+grt,10,Supply on exchanges,reconstructed,True,daily,"cumsum(F3-F4), zero intercept"
+grt,11,TVL,N/A,False,—,non-DeFi asset
+grt,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+fil,1,Active addresses,BitInfoCharts,True,daily,activeaddresses slug
+fil,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+fil,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+fil,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+fil,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+fil,6,MVRV ratio,mask,False,—,not in CM community catalog
+fil,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+fil,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+fil,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+fil,11,TVL,N/A,False,—,non-DeFi asset
+fil,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+xrp,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+xrp,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+xrp,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+xrp,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+xrp,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+xrp,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+xrp,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+xrp,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+xrp,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+xrp,11,TVL,N/A,False,—,non-DeFi asset
+xrp,12,Dev activity,mask,False,—,no meaningful dev activity
+ltc,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+ltc,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+ltc,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+ltc,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+ltc,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+ltc,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+ltc,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+ltc,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+ltc,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+ltc,11,TVL,N/A,False,—,non-DeFi asset
+ltc,12,Dev activity,mask,False,—,no meaningful dev activity
+xlm,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+xlm,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+xlm,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+xlm,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+xlm,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+xlm,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+xlm,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+xlm,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+xlm,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+xlm,11,TVL,N/A,False,—,non-DeFi asset
+xlm,12,Dev activity,mask,False,—,no meaningful dev activity
+bnb,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+bnb,2,Transaction volume USD,BitInfoCharts,True,daily,sentbyaddress slug verified
+bnb,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+bnb,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+bnb,5,Network growth,BitInfoCharts,True,daily,newaddresses slug verified
+bnb,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+bnb,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+bnb,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+bnb,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+bnb,11,TVL,N/A,False,—,non-DeFi asset
+bnb,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token
+paxg,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+paxg,2,Transaction volume USD,mask,False,—,no tx vol data free
+paxg,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+paxg,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+paxg,5,Network growth,mask,False,—,not on BIC; CM AdrNewCnt paywalled
+paxg,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+paxg,7,NVT ratio (computed),mask,False,—,requires F2
+paxg,9,Velocity (computed),mask,False,—,requires F2
+paxg,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+paxg,11,TVL,N/A,False,—,non-DeFi asset
+paxg,12,Dev activity,mask,False,—,no meaningful dev activity
+xaut,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+xaut,2,Transaction volume USD,mask,False,—,no tx vol data free
+xaut,3,Exchange inflow,mask,False,—,non-EVM L1 flows not free
+xaut,4,Exchange outflow,mask,False,—,non-EVM L1 flows not free
+xaut,5,Network growth,mask,False,—,not on BIC; CM AdrNewCnt paywalled
+xaut,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+xaut,7,NVT ratio (computed),mask,False,—,requires F2
+xaut,9,Velocity (computed),mask,False,—,requires F2
+xaut,10,Supply on exchanges,mask,False,—,no flow data to reconstruct from
+xaut,11,TVL,N/A,False,—,non-DeFi asset
+xaut,12,Dev activity,mask,False,—,no meaningful dev activity
+dai,1,Active addresses,CoinMetrics,True,daily,confirmed 30d pull
+dai,2,Transaction volume USD,Dune SQL,True,daily,erc20 transfer × price join
+dai,3,Exchange inflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+dai,4,Exchange outflow,Dune SQL,True,daily/hourly,dune_exchange_flows.sql
+dai,5,Network growth,mask,False,—,not on BIC; CM AdrNewCnt paywalled
+dai,6,MVRV ratio,CoinMetrics,True,daily,CapMVRVCur confirmed
+dai,7,NVT ratio (computed),computed,True,daily,F2 / CapMrktCurUSD
+dai,9,Velocity (computed),computed,True,daily,F2 / SplyCur
+dai,10,Supply on exchanges,reconstructed,True,daily,"cumsum(F3-F4), zero intercept"
+dai,11,TVL,DefiLlama,True,daily,confirmed 2732 rows to 2026
+dai,12,Dev activity,GitHub API,True,daily,commit count; 5000 RPH with token

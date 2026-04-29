@@ -1,0 +1,748 @@
+asset,date,event_type_id,event_title,source,confidence_score
+AAVE,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+ADA,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+ATOM,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+AVAX,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+BNB,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+BTC,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+CRV,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+DAI,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+DAI,2020-03-12,8,"MakerDAO Black Thursday: zero-bid auctions, ~$4M bad debt (approximate)",https://blog.makerdao.com/recent-market-activity-and-next-steps/,1.0
+DOGE,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+DOT,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+ETH,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+FIL,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+GRT,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+LDO,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+LINK,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+LTC,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+MKR,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+MKR,2020-03-12,8,"MakerDAO Black Thursday: zero-bid auctions, ~$4M bad debt (approximate)",https://blog.makerdao.com/recent-market-activity-and-next-steps/,1.0
+PAXG,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+PEPE,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+SHIB,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+SOL,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+UNI,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+XAUT,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+XLM,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+XRP,2020-03-12,8,"Black Thursday: COVID crash, BTC ~-50% over crash window, DeFi liquidation cascade",https://www.coindesk.com/markets/2020/03/13/most-influential-2020-black-thursday-and-defis-near-collapse/,1.0
+BTC,2020-05-11,1,Bitcoin third halving (block 630000),https://www.bitcoinmagazine.com/markets/bitcoin-third-halving-block-630000-mined,1.0
+BTC,2020-08-11,4,"MicroStrategy first BTC purchase (21,454 BTC)",https://www.microstrategy.com/press/microstrategy-adopts-bitcoin-as-primary-treasury-reserve-asset_08-11-2020,1.0
+DOT,2020-08-18,10,Polkadot DOT transfers enabled (token trading live),https://polkadot.network/blog/polkadot-launch-process-complete/,1.0
+DOT,2020-08-21,2,"Polkadot redenomination day (1:100 split, supply 10M→1B)",https://polkadot.network/blog/redenomination-of-dot-planned-for-august/,1.0
+UNI,2020-09-17,5,Uniswap UNI token launch and retroactive airdrop,https://blog.uniswap.org/uni,1.0
+AVAX,2020-09-21,10,Avalanche mainnet launch,https://medium.com/avalancheavax/avalanche-mainnet-is-live-3a2384df5f3,1.0
+AAVE,2020-10-02,4,Aave AAVE token migration from LEND (100:1 swap),https://aave.com/blog/aavenomics-introducing-the-aave-token,1.0
+FIL,2020-10-15,10,Filecoin mainnet launch,https://filecoin.io/blog/posts/filecoin-mainnet-is-live/,1.0
+ETH,2020-12-01,3,Ethereum Beacon Chain genesis (PoS launch),https://ethereum.org/en/history/#beacon-chain-genesis,1.0
+GRT,2020-12-17,10,The Graph mainnet launch,https://thegraph.com/blog/the-graph-network-in-depth-part-1/,1.0
+XRP,2020-12-22,7,SEC sues Ripple over XRP as unregistered security,https://www.sec.gov/news/press-release/2020-338,1.0
+LDO,2021-01-05,10,Lido staking protocol launch (approximate; date varies by source),https://blog.lido.fi/introducing-lido/,0.6
+ATOM,2021-02-18,3,Cosmos Stargate upgrade goes live,https://blog.cosmos.network/stargate-upgrade-is-here-cosmos-hub-ibc-launch-1aa48b6cb5b1,1.0
+ATOM,2021-03-29,3,Cosmos IBC transfers enabled (cross-chain interoperability live),https://blog.cosmos.network/stargate-upgrade-is-here-cosmos-hub-ibc-launch-1aa48b6cb5b1,1.0
+DOGE,2021-04-15,7,DOGE +400% week (broader meme-coin rally; market-narrative wording),https://www.coindesk.com/markets/2021/04/16/dogecoin-doubles-in-24-hours-as-meme-coin-mania-returns/,0.9
+DOGE,2021-05-08,7,Elon Musk SNL appearance (DOGE -35% during/after show),https://www.coindesk.com/markets/2021/05/09/dogecoin-tumbles-as-elon-musk-calls-it-a-hustle-on-snl/,1.0
+SHIB,2021-05-10,4,SHIB Binance listing (price spike to ATH),https://www.binance.com/en/support/announcement/binance-will-list-shiba-inu-shib-in-the-innovation-zone-with-shib-usdt-shib-busd-trading-pairs-7c2ddf7a30bd44d18d6c34f54e75d76e,1.0
+AAVE,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+ADA,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+ATOM,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+AVAX,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+BNB,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+BTC,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+CRV,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+DAI,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+DOGE,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+DOT,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+ETH,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+FIL,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+GRT,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+LDO,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+LINK,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+LTC,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+MKR,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+PAXG,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+PEPE,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+SHIB,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+SOL,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+UNI,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+XAUT,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+XLM,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+XRP,2021-05-21,7,China State Council committee calls for crackdown on Bitcoin mining and trading,https://www.reuters.com/world/china/china-state-council-committee-vows-crack-down-bitcoin-mining-trading-2021-05-21/,1.0
+ETH,2021-08-05,3,Ethereum London hard fork (EIP-1559),https://ethereum.org/en/history/#london,1.0
+AAVE,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+AAVE,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+ADA,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+ADA,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+ATOM,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+ATOM,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+AVAX,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+AVAX,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+BNB,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+BNB,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+BTC,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+BTC,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+CRV,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+CRV,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+DAI,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+DAI,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+DOGE,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+DOGE,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+DOT,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+DOT,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+ETH,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+ETH,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+FIL,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+FIL,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+GRT,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+GRT,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+LDO,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+LDO,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+LINK,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+LINK,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+LTC,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+LTC,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+MKR,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+MKR,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+PAXG,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+PAXG,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+PEPE,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+PEPE,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+SHIB,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+SHIB,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+SOL,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+SOL,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+UNI,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+UNI,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+XAUT,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+XAUT,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+XLM,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+XLM,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+XRP,2021-08-10,8,"Poly Network hack ($600M, mostly returned)",https://www.coindesk.com/markets/2021/08/10/poly-network-hack-results-in-600m-loss-largest-in-defi-history/,1.0
+XRP,2021-08-10,7,US Infrastructure bill crypto broker provisions debated,https://www.coindesk.com/policy/2021/08/10/senate-passes-1t-infrastructure-bill-with-crypto-tax-provisions/,0.8
+ADA,2021-09-12,3,Cardano Alonzo hard fork (smart contracts),https://iohk.io/en/blog/posts/2021/09/01/the-alonzo-upgrade-explained/,1.0
+SOL,2021-09-14,8,Solana 17-hour mainnet outage,https://solana.com/news/09-14-network-outage-initial-overview,1.0
+AAVE,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+ADA,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+ATOM,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+AVAX,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+BNB,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+BTC,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+CRV,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+DAI,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+DOGE,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+DOT,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+ETH,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+FIL,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+GRT,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+LDO,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+LINK,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+LTC,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+MKR,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+PAXG,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+PEPE,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+SHIB,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+SOL,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+UNI,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+XAUT,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+XLM,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+XRP,2021-09-24,7,China declares all crypto transactions illegal,https://www.reuters.com/world/china/china-central-bank-vows-crackdown-cryptocurrency-trading-2021-09-24/,1.0
+BTC,2021-10-19,4,ProShares Bitcoin Strategy ETF (BITO) launches (futures-based),https://www.proshares.com/news/proshares-bitcoin-strategy-etf-bito-now-trading-on-nyse-arca,1.0
+DOT,2021-12-17,10,Polkadot first parachain auctions complete,https://polkadot.network/blog/polkadot-launches-parachains-first-five-parachains-on-board/,1.0
+LDO,2021-12-17,2,LDO 1-year team/treasury cliff unlock,https://research.lido.fi/t/lido-dao-token-ldo-unlock-on-december-17/954,0.8
+SOL,2022-02-02,8,"Wormhole bridge hack ($325M, Solana-Ethereum)",https://www.coindesk.com/tech/2022/02/02/blockchain-bridge-wormhole-suffers-possible-exploit-worth-over-250m/,1.0
+AAVE,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+ADA,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+ATOM,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+AVAX,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+BNB,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+BTC,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+CRV,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+DAI,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+DOGE,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+DOT,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+ETH,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+FIL,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+GRT,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+LDO,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+LINK,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+LTC,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+MKR,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+PAXG,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+PEPE,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+SHIB,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+SOL,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+UNI,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+XAUT,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+XLM,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+XRP,2022-03-23,8,"Ronin Bridge hack ($625M, Lazarus Group)",https://roninblockchain.substack.com/p/community-alert-ronin-validators,1.0
+AAVE,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+ADA,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+ATOM,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+AVAX,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+BNB,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+BTC,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+CRV,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+DAI,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+DOGE,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+DOT,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+ETH,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+FIL,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+GRT,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+LDO,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+LINK,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+LTC,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+MKR,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+PAXG,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+PEPE,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+SHIB,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+SOL,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+UNI,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+XAUT,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+XLM,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+XRP,2022-05-09,8,Terra UST depeg begins (collapse over May 9-12),https://www.coindesk.com/learn/the-fall-of-terra-a-timeline-of-the-meteoric-rise-and-crash-of-ust-and-luna/,1.0
+SOL,2022-06-01,8,"Solana extended outage (~4 hours, block production halted)",https://status.solana.com/incidents/3xnjz4t8ynyz,0.8
+AAVE,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+ADA,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+ATOM,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+AVAX,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+BNB,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+BTC,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+CRV,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+DAI,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+DOGE,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+DOT,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+ETH,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+FIL,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+GRT,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+LDO,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+LINK,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+LTC,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+MKR,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+PAXG,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+PEPE,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+SHIB,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+SOL,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+UNI,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+XAUT,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+XLM,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+XRP,2022-06-12,8,Celsius pauses withdrawals (insolvency revealed),https://www.coindesk.com/business/2022/06/13/celsius-network-pauses-all-withdrawals-citing-extreme-market-conditions/,1.0
+AAVE,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+ADA,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+ATOM,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+AVAX,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+BNB,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+BTC,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+CRV,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+DAI,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+DOGE,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+DOT,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+ETH,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+FIL,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+GRT,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+LDO,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+LINK,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+LTC,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+MKR,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+PAXG,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+PEPE,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+SHIB,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+SOL,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+UNI,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+XAUT,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+XLM,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+XRP,2022-06-27,8,Three Arrows Capital ordered to liquidate by court,https://www.bloomberg.com/news/articles/2022-06-27/crypto-fund-three-arrows-ordered-to-liquidate-by-court-sources,1.0
+AAVE,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+ADA,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+ATOM,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+AVAX,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+BNB,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+BTC,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+CRV,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+DAI,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+DOGE,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+DOT,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+ETH,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+FIL,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+GRT,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+LDO,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+LINK,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+LTC,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+MKR,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+PAXG,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+PEPE,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+SHIB,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+SOL,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+UNI,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+XAUT,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+XLM,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+XRP,2022-08-01,8,"Nomad bridge hack ($190M, free-for-all exploit)",https://www.coindesk.com/tech/2022/08/02/nomad-bridge-loses-nearly-200m-in-exploit/,1.0
+ETH,2022-09-15,3,Ethereum Merge (transition to PoS),https://ethereum.org/en/roadmap/merge/,1.0
+BNB,2022-10-06,8,"BNB Chain bridge exploit (~$570M theoretical mint, network paused)",https://www.coindesk.com/business/2022/10/07/bnb-chain-confirms-100m-cross-chain-bridge-exploit/,1.0
+AAVE,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+ADA,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+ATOM,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+AVAX,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+BNB,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+BTC,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+CRV,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+DAI,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+DOGE,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+DOT,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+ETH,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+FIL,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+GRT,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+LDO,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+LINK,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+LTC,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+MKR,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+PAXG,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+PEPE,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+SHIB,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+SOL,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+UNI,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+XAUT,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+XLM,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+XRP,2022-11-08,8,FTX collapse accelerates: FTT selloff and FTX withdrawal halt,https://www.reuters.com/business/finance/ftx-suspends-non-fiat-customer-withdrawals-2022-11-08/,1.0
+AAVE,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+ADA,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+ATOM,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+AVAX,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+BNB,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+BTC,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+CRV,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+DAI,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+DOGE,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+DOT,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+ETH,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+FIL,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+GRT,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+LDO,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+LINK,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+LTC,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+MKR,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+PAXG,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+PEPE,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+SHIB,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+SOL,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+UNI,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+XAUT,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+XLM,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+XRP,2022-11-11,8,FTX bankruptcy filing (Chapter 11),https://www.reuters.com/business/finance/crypto-exchange-ftx-files-bankruptcy-protection-us-2022-11-11/,1.0
+DAI,2023-03-11,8,DAI USDC-collateral depeg during SVB crisis (~7% deviation),https://blog.makerdao.com/recent-events-and-the-state-of-the-system/,1.0
+AAVE,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+ADA,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+ATOM,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+AVAX,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+BNB,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+BTC,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+CRV,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+DAI,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+DOGE,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+DOT,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+ETH,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+FIL,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+GRT,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+LDO,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+LINK,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+LTC,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+MKR,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+PAXG,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+PEPE,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+SHIB,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+SOL,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+UNI,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+XAUT,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+XLM,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+XRP,2023-03-13,8,"Euler Finance flash loan attack ($197M, mostly returned)",https://www.coindesk.com/tech/2023/03/13/defi-lender-euler-finance-suffers-197m-flash-loan-attack/,1.0
+ETH,2023-04-12,3,Ethereum Shapella upgrade (staked ETH withdrawals enabled),https://ethereum.org/en/history/#shapella,1.0
+PEPE,2023-04-14,4,PEPE token contract deployed on Ethereum (approximate launch),https://etherscan.io/token/0x6982508145454ce325ddbe47a25d4ec3d2311933,0.7
+PEPE,2023-05-05,4,PEPE Binance listing,https://www.binance.com/en/support/announcement/binance-will-list-floki-floki-and-pepe-pepe-in-the-innovation-zone-3a78f2ad28814f6ab86dc16d0a8e4a3a,1.0
+BNB,2023-06-05,7,SEC sues Binance entities and Changpeng Zhao,https://www.sec.gov/news/press-release/2023-101,1.0
+BTC,2023-06-05,7,SEC sues Binance entities and Changpeng Zhao,https://www.sec.gov/news/press-release/2023-101,1.0
+ETH,2023-06-05,7,SEC sues Binance entities and Changpeng Zhao,https://www.sec.gov/news/press-release/2023-101,1.0
+AAVE,2023-06-06,7,SEC Coinbase complaint names several crypto assets as securities,https://www.sec.gov/news/press-release/2023-102,0.9
+BTC,2023-06-06,7,SEC sues Coinbase,https://www.sec.gov/news/press-release/2023-102,1.0
+CRV,2023-06-06,7,SEC Coinbase complaint names several crypto assets as securities,https://www.sec.gov/news/press-release/2023-102,0.9
+ETH,2023-06-06,7,SEC sues Coinbase,https://www.sec.gov/news/press-release/2023-102,1.0
+LDO,2023-06-06,7,SEC Coinbase complaint names several crypto assets as securities,https://www.sec.gov/news/press-release/2023-102,0.9
+UNI,2023-06-06,7,SEC Coinbase complaint names several crypto assets as securities,https://www.sec.gov/news/press-release/2023-102,0.9
+XRP,2023-07-13,7,Ripple partial victory: programmatic XRP sales not securities (Torres ruling),https://www.coindesk.com/policy/2023/07/13/ripple-secures-partial-win-against-sec-in-programmatic-xrp-sales-case/,1.0
+CRV,2023-07-30,8,"Curve Finance reentrancy exploit (~$70M, Vyper compiler bug)",https://www.coindesk.com/tech/2023/07/30/curve-finance-pools-exploited-in-over-47m-reentrancy-hack/,1.0
+AAVE,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+ADA,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+ATOM,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+AVAX,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+BNB,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+BTC,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+CRV,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+DAI,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+DOGE,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+DOT,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+ETH,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+FIL,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+GRT,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+LDO,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+LINK,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+LTC,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+MKR,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+PAXG,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+PEPE,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+SHIB,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+SOL,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+UNI,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+XAUT,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+XLM,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+XRP,2023-09-23,8,Mixin Network database breach ($200M),https://x.com/MixinKernel/status/1705973503187202533,0.9
+BNB,2023-11-21,7,"CZ pleads guilty, $4.3B Binance settlement, steps down as CEO",https://www.justice.gov/opa/pr/binance-and-ceo-plead-guilty-federal-charges-4b-resolution,1.0
+BTC,2024-01-10,7,SEC approves spot Bitcoin ETFs,https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023,1.0
+BTC,2024-01-11,4,Spot Bitcoin ETFs begin trading (11 issuers),https://www.coindesk.com/markets/2024/01/11/bitcoin-spot-etfs-begin-trading-on-us-exchanges-after-decade-long-wait/,1.0
+AVAX,2024-02-09,2,"AVAX large team/foundation unlock (~9.5M tokens, approximate)",https://token.unlocks.app/avalanche,0.7
+ETH,2024-03-13,3,Ethereum Dencun upgrade (proto-danksharding/EIP-4844),https://ethereum.org/en/history/#dencun,1.0
+BTC,2024-04-19,1,Bitcoin fourth halving (block 840000),https://www.coindesk.com/markets/2024/04/20/bitcoin-undergoes-fourth-halving,1.0
+ETH,2024-05-23,7,SEC approves spot Ethereum ETFs (19b-4 forms),https://www.sec.gov/files/rules/sro/nysearca/2024/34-100224.pdf,1.0
+BNB,2024-07-18,8,WazirX hack: roughly $230M-$235M stolen,https://www.coindesk.com/business/2024/07/18/wazirx-loses-230m-in-suspected-hack-pauses-trading/,1.0
+ETH,2024-07-23,4,Spot Ethereum ETFs begin trading,https://www.coindesk.com/markets/2024/07/23/spot-ether-etfs-begin-trading-on-us-stock-exchanges/,1.0
+AAVE,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+ADA,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+ATOM,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+AVAX,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+BNB,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+BTC,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+CRV,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+DAI,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+DOGE,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+DOT,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+ETH,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+FIL,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+GRT,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+LDO,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+LINK,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+LTC,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+MKR,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+PAXG,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+PEPE,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+SHIB,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+SOL,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+UNI,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+XAUT,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+XLM,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+XRP,2024-08-05,8,"Yen carry trade unwind crash (BTC ~-16% intraday, global risk-off)",https://www.coindesk.com/markets/2024/08/05/bitcoin-falls-15-as-japans-nikkei-225-suffers-largest-single-day-drop-since-1987/,1.0
+ETH,2024-10-07,7,FTX bankruptcy plan approved (creditors to receive ~118% in cash),https://www.reuters.com/technology/ftx-cryptocurrency-exchange-wins-court-approval-its-bankruptcy-wind-down-plan-2024-10-07/,1.0
+AAVE,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+ADA,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+ATOM,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+AVAX,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+BNB,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+BTC,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+CRV,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+DAI,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+DOGE,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+DOT,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+ETH,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+FIL,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+GRT,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+LDO,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+LINK,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+LTC,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+MKR,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+PAXG,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+PEPE,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+SHIB,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+SOL,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+UNI,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+XAUT,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+XLM,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+XRP,2024-11-05,7,US presidential election: Trump wins (BTC +10% within 24h),https://www.coindesk.com/markets/2024/11/06/bitcoin-hits-fresh-record-high-of-75000-as-trump-claims-presidential-election-victory/,1.0
+AAVE,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+ADA,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+ATOM,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+AVAX,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+BNB,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+BTC,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+CRV,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+DAI,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+DOGE,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+DOT,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+ETH,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+FIL,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+GRT,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+LDO,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+LINK,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+LTC,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+MKR,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+PAXG,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+PEPE,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+SHIB,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+SOL,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+UNI,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+XAUT,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+XLM,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+XRP,2024-11-21,7,SEC Chair Gary Gensler announces resignation effective Jan 20 2025,https://www.sec.gov/news/press-release/2024-186,1.0
+BTC,2024-12-05,1,"BTC crosses $100,000 for the first time",https://www.coindesk.com/markets/2024/12/05/bitcoin-tops-100000-for-the-first-time-after-trump-pick-of-pro-crypto-sec-chair/,1.0
+SOL,2025-01-17,4,Official TRUMP memecoin launches on Solana (multi-billion FDV in hours),https://www.coindesk.com/markets/2025/01/18/donald-trump-launches-his-own-memecoin-trump-on-solana/,1.0
+SOL,2025-01-19,1,"SOL all-time high (~$275-$294 range across exchanges, TRUMP token spillover)",https://decrypt.co/302658/sol-hits-new-all-time-high-as-trump-coin-trading-frenzy-engulfs-solana,0.9
+AAVE,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+ADA,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+ATOM,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+AVAX,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+BNB,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+BTC,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+CRV,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+DAI,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+DOGE,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+DOT,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+ETH,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+FIL,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+GRT,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+LDO,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+LINK,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+LTC,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+MKR,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+PAXG,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+PEPE,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+SHIB,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+SOL,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+UNI,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+XAUT,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+XLM,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+XRP,2025-01-20,7,Trump inauguration (pro-crypto policy expected),https://www.whitehouse.gov/news/,1.0
+AAVE,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+ADA,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+ATOM,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+AVAX,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+BNB,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+BTC,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+CRV,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+DAI,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+DOGE,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+DOT,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+ETH,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+FIL,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+GRT,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+LDO,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+LINK,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+LTC,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+MKR,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+PAXG,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+PEPE,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+SHIB,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+SOL,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+UNI,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+XAUT,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+XLM,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+XRP,2025-01-21,7,Trump pardons Ross Ulbricht (Silk Road founder),https://www.coindesk.com/policy/2025/01/22/trump-pardons-ross-ulbricht-silk-road-founder/,1.0
+AAVE,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+ADA,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+ATOM,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+AVAX,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+BNB,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+BTC,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+CRV,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+DAI,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+DOGE,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+DOT,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+ETH,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+FIL,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+GRT,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+LDO,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+LINK,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+LTC,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+MKR,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+PAXG,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+PEPE,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+SHIB,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+SOL,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+UNI,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+XAUT,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+XLM,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+XRP,2025-01-23,7,Trump signs digital-assets executive order (Strengthening American Leadership in Digital Financial Technology),https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/,1.0
+ETH,2025-02-21,8,"Bybit cold wallet hack: $1.5B ETH stolen (largest crypto hack ever, Lazarus)",https://www.chainalysis.com/blog/bybit-exchange-hack-february-2025-crypto-security-dprk/,1.0
+ADA,2025-03-02,7,"Trump names XRP, SOL, ADA, BTC, ETH in proposed crypto reserve (Truth Social post)",https://www.coindesk.com/policy/2025/03/02/trump-names-xrp-sol-ada-as-included-in-us-crypto-reserve/,0.9
+ETH,2025-03-02,7,"Trump names XRP, SOL, ADA, BTC, ETH in proposed crypto reserve (Truth Social post)",https://www.coindesk.com/policy/2025/03/02/trump-names-xrp-sol-ada-as-included-in-us-crypto-reserve/,0.9
+SOL,2025-03-02,7,"Trump names XRP, SOL, ADA, BTC, ETH in proposed crypto reserve (Truth Social post)",https://www.coindesk.com/policy/2025/03/02/trump-names-xrp-sol-ada-as-included-in-us-crypto-reserve/,0.9
+XRP,2025-03-02,7,"Trump names XRP, SOL, ADA, BTC, ETH in proposed crypto reserve (Truth Social post)",https://www.coindesk.com/policy/2025/03/02/trump-names-xrp-sol-ada-as-included-in-us-crypto-reserve/,0.9
+AAVE,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+ADA,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+ATOM,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+AVAX,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+BNB,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+BTC,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+CRV,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+DAI,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+DOGE,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+DOT,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+ETH,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+FIL,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+GRT,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+LDO,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+LINK,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+LTC,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+MKR,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+PAXG,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+PEPE,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+SHIB,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+SOL,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+UNI,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+XAUT,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+XLM,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+XRP,2025-03-04,7,Senate votes to overturn IRS DeFi broker rule,https://www.coindesk.com/policy/2025/03/05/senate-votes-to-overturn-irs-rule-on-defi-brokers/,0.9
+BTC,2025-03-06,7,Trump executive order: Strategic Bitcoin Reserve and Digital Asset Stockpile,https://www.whitehouse.gov/presidential-actions/2025/03/establishment-of-the-strategic-bitcoin-reserve-and-united-states-digital-asset-stockpile/,1.0
+AAVE,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+ADA,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+ATOM,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+AVAX,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+BNB,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+BTC,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+CRV,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+DAI,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+DOGE,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+DOT,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+ETH,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+FIL,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+GRT,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+LDO,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+LINK,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+LTC,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+MKR,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+PAXG,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+PEPE,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+SHIB,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+SOL,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+UNI,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+XAUT,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+XLM,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+XRP,2025-04-10,7,Trump signs IRS DeFi broker rule repeal into law,https://www.coindesk.com/policy/2025/04/10/trump-signs-defi-broker-rule-repeal/,0.9
+AAVE,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+ADA,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+ATOM,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+AVAX,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+BNB,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+BTC,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+CRV,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+DAI,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+DOGE,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+DOT,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+ETH,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+FIL,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+GRT,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+LDO,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+LINK,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+LTC,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+MKR,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+PAXG,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+PEPE,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+SHIB,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+SOL,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+UNI,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+XAUT,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+XLM,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+XRP,2025-06-17,7,Senate passes GENIUS Act for stablecoins (68-30 vote),https://www.banking.senate.gov/newsroom/majority/scott-cheers-senate-passage-of-the-genius-act,1.0
+BTC,2025-07-14,1,"BTC above $123,000 (institutional ETF inflows)",https://www.coindesk.com/markets/2025/07/14/bitcoin-hits-all-time-high-above-123000-as-etf-inflows-accelerate/,0.9
+AAVE,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+ADA,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+ATOM,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+AVAX,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+BNB,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+BTC,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+CRV,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+DAI,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+DOGE,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+DOT,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+ETH,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+FIL,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+GRT,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+LDO,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+LINK,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+LTC,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+MKR,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+PAXG,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+PEPE,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+SHIB,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+SOL,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+UNI,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+XAUT,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+XLM,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+XRP,2025-07-18,7,Trump signs GENIUS Act into law (federal stablecoin framework),https://www.whitehouse.gov/presidential-actions/2025/07/genius-act/,1.0
+XRP,2025-08-08,7,SEC and Ripple drop Second Circuit appeals (case formally closed),https://www.coindesk.com/policy/2025/08/08/sec-and-ripple-formally-end-years-long-xrp-legal-battle-with-dropped-appeals/,1.0
+AAVE,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+ADA,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+ATOM,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+AVAX,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+BNB,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+BTC,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+CRV,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+DAI,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+DOGE,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+DOT,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+ETH,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+FIL,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+GRT,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+LDO,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+LINK,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+LTC,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+MKR,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+PAXG,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+PEPE,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+SHIB,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+SOL,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+UNI,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+XAUT,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+XLM,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+XRP,2025-09-17,7,SEC adopts generic listing standards for crypto ETPs (75-day approval),https://www.sec.gov/news/press-release/2025-150,1.0
+BTC,2025-10-06,1,"BTC reaches all-time high near $126,000",https://www.coindesk.com/markets/2025/10/06/bitcoin-hits-all-time-high-of-126000/,1.0
+AAVE,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+ADA,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+ATOM,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+AVAX,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+BNB,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+BNB,2025-10-10,8,Binance Earn assets USDe/BNSOL/WBETH depeg during cascade ($283M user comp),https://www.binance.com/en/support/announcement/binance-statement-on-october-10-market-event,0.9
+BTC,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+CRV,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+DAI,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+DOGE,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+DOT,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+ETH,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+FIL,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+GRT,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+LDO,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+LINK,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+LTC,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+MKR,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+PAXG,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+PEPE,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+SHIB,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+SOL,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+UNI,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+XAUT,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+XLM,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+XRP,2025-10-10,8,Trump announces 100% China tariffs; $19B+ crypto liquidation cascade,https://www.coindesk.com/markets/2025/10/11/crypto-liquidations-top-19-billion-in-largest-deleveraging-event-on-record/,1.0
+LTC,2025-10-28,4,First spot Litecoin ETPs begin trading,https://www.coindesk.com/markets/2025/10/28/spot-ltc-etfs-launch/,0.9
+SOL,2025-10-28,4,First spot Solana ETPs begin trading on US exchanges,https://www.coindesk.com/markets/2025/10/28/spot-solana-etfs-begin-trading-on-us-exchanges/,1.0
+XRP,2025-11-13,4,First spot XRP ETF begins trading on Nasdaq (Canary XRPC),https://www.coindesk.com/markets/2025/11/13/first-us-spot-xrp-etf-begins-trading-on-nasdaq/,1.0
+BTC,2025-11-20,7,Texas becomes first US state to purchase BTC for strategic reserve ($5M via IBIT),https://www.coindesk.com/policy/2025/11/25/texas-becomes-first-us-state-to-buy-bitcoin-for-strategic-reserve/,0.9
+DOGE,2025-11-24,4,First US spot Dogecoin ETF/ETP (GDOG) begins trading,https://www.coindesk.com/markets/2025/11/24/first-us-spot-dogecoin-etf-launches/,0.9
+AAVE,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+ADA,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+ATOM,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+AVAX,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+BNB,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+BTC,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+CRV,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+DAI,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+DOGE,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+DOT,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+ETH,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+FIL,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+GRT,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+LDO,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+LINK,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+LTC,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+MKR,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+PAXG,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+PEPE,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+SHIB,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+SOL,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+UNI,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+XAUT,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+XLM,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0
+XRP,2025-12-11,7,Do Kwon sentenced to 15 years in Terra/LUNA fraud case,https://www.coindesk.com/policy/2025/12/11/do-kwon-sentenced-15-years-terra-luna-fraud/,1.0

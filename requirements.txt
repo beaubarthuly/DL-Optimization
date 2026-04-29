@@ -24,6 +24,14 @@ scikit-learn>=1.4.0
 transformers>=4.40.0
 sentencepiece>=0.2.0
 
+# ── Data collection APIs ─────────────────────────────────────────────────────
+python-binance>=1.0.19   # Binance klines (OHLCV)
+requests>=2.31.0         # CoinMetrics, DefiLlama, GitHub REST calls
+defillama2>=0.1.0        # DefiLlama TVL (on-chain feature 11)
+zstandard>=0.22.0        # Decompress Pushshift .zst Reddit archives
+python-dotenv>=1.0.0     # Load .env API keys
+polars>=1.0.0            # Fast DataFrame library (Reddit coverage aggregation)
+
 # ── Utilities ────────────────────────────────────────────────────────────────
 tqdm>=4.66.0
 rich>=13.7.0

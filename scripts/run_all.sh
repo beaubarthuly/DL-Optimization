@@ -67,6 +67,9 @@ run_step "00" "Environment check" \
 run_step "01" "Fetch raw data" \
   "python $ROOT/scripts/run_01_fetch_data.py --universe $UNIVERSE"
 
+run_step "01b" "Embed Reddit sentiment (CryptoBERT)" \
+  "python $ROOT/scripts/run_01b_embed_sentiment.py"
+
 run_step "02" "Preprocess data" \
   "python $ROOT/scripts/run_02_preprocess.py --universe $UNIVERSE --compute $COMPUTE"
 

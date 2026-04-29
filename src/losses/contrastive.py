@@ -35,5 +35,5 @@ def contrastive_loss(
     # Diagonal entries are positives (same asset)
     labels = torch.arange(N, device=m1.device).unsqueeze(0).expand(B, -1)  # (B, N)
 
-    loss = F.cross_entropy(sim.view(B * N, N), labels.view(B * N))
+    loss = F.cross_entropy(sim.reshape(B * N, N), labels.reshape(B * N))
     return loss

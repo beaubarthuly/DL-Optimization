@@ -64,7 +64,7 @@ def test_safety_floors_not_violated(full_model, synth_past, synth_future, synth_
             r_scenarios=torch.randn(B, S, N), drawdown=torch.zeros(B), solve_qp=False,
         )
 
-    floored = apply_floors(out["delta"], out["sigma_target"], torch.zeros(B), l_base=0.005)
+    floored = apply_floors(out["delta"], out["sigma_target"], torch.zeros(B), l_base=0.005, sigma2=out["sigma2"])
 
     assert (floored["E_min"] >= E_MIN_FLOOR - 1e-5).all(), "E_min floor violated"
     assert (floored["C_min"] >= C_MIN_FLOOR - 1e-5).all(), "C_min floor violated"

@@ -32,6 +32,7 @@ def apply_floors(
     sigma_target: torch.Tensor,
     drawdown: torch.Tensor,
     l_base: float,
+    sigma2: torch.Tensor,
 ) -> dict[str, torch.Tensor | float]:
     """Clamp NN-produced constraint parameters to their safety floors.
 
@@ -40,17 +41,20 @@ def apply_floors(
         sigma_target:  (B, N) — NN-predicted per-asset vol budget ∈ [0.01, 0.05]
         drawdown:      (B,)   — current portfolio drawdown from equity peak ∈ [0, 1]
         l_base:        float  — CVaR loss budget base (from config)
+        sigma2:        (B, N) — per-asset predicted variance from SNGP (σ²_i)
 
     Returns dict with floored/clamped parameters ready for QP.
     """
     # C1: E_min = max(0.20, 1 - 0.6*δ) — floor ensures ≥ 0.20
     E_min = torch.clamp(1.0 - 0.6 * delta, min=E_MIN_FLOOR)
 
-    # C3: per-asset position cap — NN can reduce below W_BAR but not exceed it
+    # C3: per-asset position cap — eq 63: min(w̄(1-0.4δ), σ_target,i / σ_i)
+    # σ_i = sqrt(σ²_i) from SNGP; high-vol assets get smaller caps automatically
+    sigma_i = sigma2.sqrt().clamp(min=1e-8)                      # (B, N)
     pos_cap_delta = W_BAR * (1.0 - 0.4 * delta)                  # (B,)
     pos_cap = torch.minimum(
         pos_cap_delta.unsqueeze(-1).expand_as(sigma_target),
-        sigma_target / (sigma_target + 1e-8) * W_BAR,            # approx vol-scaled
+        sigma_target / sigma_i,                                   # vol-scaled cap (eq 63)
     )
     pos_cap = torch.clamp(pos_cap, max=W_BAR)
 

@@ -58,12 +58,18 @@ def from_config(universe_cfg: dict[str, Any]) -> Universe:
     default_cost = 0.001
     transaction_costs = [txn_cfg.get(a, default_cost) for a in assets]
 
+    static_features = dict(universe_cfg.get("static_features", {}))
+    # Stash graph topology under magic keys so graph_builder can read them
+    graph_cfg = universe_cfg.get("graph", {})
+    static_features["__graph_protocol_deps__"] = graph_cfg.get("protocol_deps", [])
+    static_features["__graph_liquidity_pairs__"] = graph_cfg.get("liquidity_pairs", [])
+
     return Universe(
         assets=assets,
         sector_map=sector_map,
         defensive_idx=defensive_idx,
         transaction_costs=transaction_costs,
-        static_features=universe_cfg.get("static_features", {}),
+        static_features=static_features,
     )
 
 

@@ -56,6 +56,7 @@ N = universe.N
 
 # QP layer requires universe-specific parameters
 qp_kwargs = {
+    "r": cfg.model.r,
     "sector_map": universe.sector_map,
     "defensive_idx": universe.defensive_idx,
     "gamma": universe.gamma(),
@@ -85,6 +86,17 @@ print(f"Stage 3: {trainable_count(model):,} trainable parameters (all)")
 
 lm = MDCALightningModule(model, stage=3, cfg=cfg)
 
+from src.data.datamodule import MDCADataModule
+universe_dict = OmegaConf.to_container(cfg.get("universe", cfg), resolve=True)
+dm = MDCADataModule(
+    cfg=cfg,
+    universe_dict=universe_dict,
+    processed_dir=ROOT / cfg.paths.data_processed,
+    train_end=cfg.get("train_end", "2024-06-30"),
+    val_end=cfg.get("val_end", "2024-12-31"),
+    stage=3,
+)
+
 ckpt_dir = str(ROOT / cfg.paths.checkpoints / "stage3")
 callbacks = [
     ModelCheckpoint(dirpath=ckpt_dir, monitor="val/loss", mode="min", save_top_k=3, filename="stage3-{epoch:02d}-{val/loss:.4f}"),
@@ -100,6 +112,4 @@ trainer = pl.Trainer(
     callbacks=callbacks,
 )
 
-print("\nReady for Stage 3 decision-focused fine-tuning.")
-print("Wire a DataModule (must include r_scenarios for CVaR constraint)")
-print("and call trainer.fit(lm, datamodule)")
+trainer.fit(lm, datamodule=dm)

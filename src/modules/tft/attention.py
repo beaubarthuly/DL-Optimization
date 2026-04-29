@@ -50,10 +50,14 @@ class InterpretableMultiHeadAttention(nn.Module):
     def forward(
         self,
         x: torch.Tensor,
+        phi_tilde: torch.Tensor | None = None,
         causal_mask: bool = True,
     ) -> tuple[torch.Tensor, torch.Tensor]:
         """
-        x: (batch, seq_len, d)  — θ output from static enrichment
+        x:          (batch, seq_len, d)  — θ from static enrichment (attention input)
+        phi_tilde:  (batch, seq_len, d)  — φ̃ from LSTM gated skip (eq 27 residual).
+                    When provided, this is used as the residual in eq 27 instead of x,
+                    matching the spec which says ψ̃ = LayerNorm(φ̃ + GLU(ψ)).
 
         Returns:
             psi_tilde: (batch, seq_len, d)  — final TFT output
@@ -84,6 +88,8 @@ class InterpretableMultiHeadAttention(nn.Module):
 
         # Position-wise GRN + gated skip (eqs 26–27)
         psi = self.grn_psi(H_tilde)
-        psi_tilde = self.norm_out(x + self.glu_skip(psi))
+        # Eq 27: ψ̃ = LayerNorm(φ̃ + GLU(ψ)) — residual from pre-enrichment LSTM output
+        residual = phi_tilde if phi_tilde is not None else x
+        psi_tilde = self.norm_out(residual + self.glu_skip(psi))
 
         return psi_tilde, A_avg

@@ -1,0 +1,288 @@
+# Production universe — 25 large-cap crypto assets.
+# N=25 is derived as len(assets); never hardcode it elsewhere.
+# Training window: 2020-01-01 – 2024-12-31 (5 years, daily resolution).
+
+assets:
+  # L1 chains
+  - BTC
+  - ETH
+  - SOL
+  - ADA
+  - AVAX
+  - DOT
+  - ATOM
+  # DeFi
+  - UNI
+  - AAVE
+  - MKR
+  - CRV
+  - LDO
+  # Meme
+  - DOGE
+  - SHIB
+  - PEPE
+  # Infrastructure
+  - LINK
+  - GRT
+  - FIL
+  # Payments
+  - XRP
+  - LTC
+  - XLM
+  # Exchange
+  - BNB
+  # Defensive (gold-backed + stablecoin)
+  - PAXG
+  - XAUT
+  - DAI
+
+sectors:
+  L1:       [BTC, ETH, SOL, ADA, AVAX, DOT, ATOM]
+  L2:       []
+  DeFi:     [UNI, AAVE, MKR, CRV, LDO]
+  Meme:     [DOGE, SHIB, PEPE]
+  Infra:    [LINK, GRT, FIL]
+  Payments: [XRP, LTC, XLM]
+  Exchange: [BNB]
+  Gold:     [PAXG, XAUT]
+  Stable:   [DAI]
+
+# C5 defensive set (eq 65 in §7.3)
+defensive_set: [PAXG, XAUT, DAI]
+
+# Per-asset transaction costs γ_i (round-trip fraction; e.g. 0.001 = 10bps)
+transaction_costs:
+  BTC:  0.0005
+  ETH:  0.0005
+  SOL:  0.0008
+  ADA:  0.0008
+  AVAX: 0.0010
+  DOT:  0.0008
+  ATOM: 0.0010
+  UNI:  0.0010
+  AAVE: 0.0010
+  MKR:  0.0010
+  CRV:  0.0015
+  LDO:  0.0015
+  DOGE: 0.0010
+  SHIB: 0.0020
+  PEPE: 0.0030
+  LINK: 0.0008
+  GRT:  0.0015
+  FIL:  0.0015
+  XRP:  0.0005
+  LTC:  0.0008
+  XLM:  0.0008
+  BNB:  0.0008
+  PAXG: 0.0010
+  XAUT: 0.0010
+  DAI:  0.0002
+
+# Heterogeneous graph edges (Module 3)
+# protocol_dep: ERC-20 tokens depend on ETH for settlement
+# liquidity_pairs: assets sharing major AMM pools
+graph:
+  protocol_deps:
+    - [SHIB, ETH]
+    - [PEPE, ETH]
+    - [UNI,  ETH]
+    - [AAVE, ETH]
+    - [MKR,  ETH]
+    - [CRV,  ETH]
+    - [LDO,  ETH]
+    - [LINK, ETH]
+    - [GRT,  ETH]
+    - [PAXG, ETH]
+    - [XAUT, ETH]
+    - [DAI,  ETH]
+  liquidity_pairs:
+    - [ETH, UNI]
+    - [ETH, AAVE]
+    - [ETH, LINK]
+    - [ETH, MKR]
+    - [ETH, CRV]
+    - [ETH, LDO]
+    - [BTC, ETH]
+    - [BTC, LTC]
+
+# Static covariates per asset (encoded by src/data/universe.py → dim_static)
+static_features:
+  BTC:
+    chain_type: L1
+    sector: L1
+    consensus: PoW
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  ETH:
+    chain_type: L1
+    sector: L1
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  SOL:
+    chain_type: L1
+    sector: L1
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  ADA:
+    chain_type: L1
+    sector: L1
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  AVAX:
+    chain_type: L1
+    sector: L1
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  DOT:
+    chain_type: L1
+    sector: L1
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  ATOM:
+    chain_type: L1
+    sector: L1
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  UNI:
+    chain_type: ERC20
+    sector: DeFi
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  AAVE:
+    chain_type: ERC20
+    sector: DeFi
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  MKR:
+    chain_type: ERC20
+    sector: DeFi
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  CRV:
+    chain_type: ERC20
+    sector: DeFi
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  LDO:
+    chain_type: ERC20
+    sector: DeFi
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  DOGE:
+    chain_type: L1
+    sector: Meme
+    consensus: PoW
+    is_meme: true
+    is_stablecoin: false
+    is_gold: false
+  SHIB:
+    chain_type: ERC20
+    sector: Meme
+    consensus: PoS
+    is_meme: true
+    is_stablecoin: false
+    is_gold: false
+  PEPE:
+    chain_type: ERC20
+    sector: Meme
+    consensus: PoS
+    is_meme: true
+    is_stablecoin: false
+    is_gold: false
+  LINK:
+    chain_type: ERC20
+    sector: Infra
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  GRT:
+    chain_type: ERC20
+    sector: Infra
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  FIL:
+    chain_type: L1
+    sector: Infra
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  XRP:
+    chain_type: L1
+    sector: Payments
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  LTC:
+    chain_type: L1
+    sector: Payments
+    consensus: PoW
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  XLM:
+    chain_type: L1
+    sector: Payments
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  BNB:
+    chain_type: L1
+    sector: Exchange
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: false
+  PAXG:
+    chain_type: ERC20
+    sector: Gold
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: true
+  XAUT:
+    chain_type: ERC20
+    sector: Gold
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: false
+    is_gold: true
+  DAI:
+    chain_type: ERC20
+    sector: Stable
+    consensus: PoS
+    is_meme: false
+    is_stablecoin: true
+    is_gold: false
+
+# Data source overrides — all 25 assets use yfinance for OHLCV
+# (XAUT available on yfinance as XAUT-USD from 2020-02-07 onwards)
+data_sources: {}

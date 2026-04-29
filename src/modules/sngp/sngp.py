@@ -17,14 +17,6 @@ import torch.nn as nn
 import torch.nn.functional as F
 
 
-def _spectral_norm_linear(in_features: int, out_features: int) -> nn.Linear:
-    """Linear layer with spectral normalization applied (eq 50)."""
-    layer = nn.Linear(in_features, out_features)
-    return nn.utils.parametrize.register_parametrization(
-        layer, "weight", nn.utils.parametrizations.spectral_norm(layer).parametrizations.weight[0]  # type: ignore[arg-type]
-    ) or layer  # fallback if parametrize path differs across torch versions
-
-
 class SpectralNormFFN(nn.Module):
     """Two-layer spectral-normalized feed-forward network — eq 50."""
 

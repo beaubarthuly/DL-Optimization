@@ -2,7 +2,7 @@
 
 Each stage has a different set of trainable parameters (§8):
   Stage 1: TFT encoder only
-  Stage 2: Fusion, cross-asset, MMoE, SNGP, constraint head (TFT input proj frozen)
+  Stage 2: Fusion, cross-asset, MMoE, SNGP — TFT and QP fully frozen
   Stage 3: All modules (full unfreeze)
 """
 import torch.nn as nn
@@ -26,7 +26,13 @@ def unfreeze_stage1(model: UnifiedMDCA) -> None:
 
 
 def unfreeze_stage2(model: UnifiedMDCA) -> None:
-    """Stage 2: fusion, cross-asset, MMoE, SNGP; keep TFT input proj frozen (§8.2)."""
+    """Stage 2: fusion, cross-asset, MMoE, SNGP only; TFT and QP fully frozen (§8.2).
+
+    Spec: Trainable = Fusion, cross-asset, MMoE, SNGP (incl. constraint head).
+          Frozen    = TFT (all layers), QP layer.
+    The TFT has already learned temporal representations in Stage 1; unfreezing
+    it here would defeat the purpose of staged training.
+    """
     freeze_all(model)
     _set_grad(model.fusion, True)
     _set_grad(model.han, True)
@@ -34,16 +40,10 @@ def unfreeze_stage2(model: UnifiedMDCA) -> None:
     _set_grad(model.cross_asset_combine, True)
     _set_grad(model.mmoe, True)
     _set_grad(model.sngp, True)
-    # Keep TFT input projections frozen
-    _set_grad(model.tft.input_projs, False)
-    _set_grad(model.tft.future_proj, False)
-    # Allow TFT's higher-level components to fine-tune
-    _set_grad(model.tft.vsn, True)
-    _set_grad(model.tft.static_enc, True)
-    _set_grad(model.tft.lstm_ed, True)
-    _set_grad(model.tft.enrichment, True)
-    _set_grad(model.tft.attention, True)
-    _set_grad(model.tft.quant_heads, True)
+    # TFT stays fully frozen — freeze_all already handles this
+    # QP stays frozen (it has no learned params, but be explicit if qp is initialized)
+    if model.qp is not None:
+        _set_grad(model.qp, False)
 
 
 def unfreeze_stage3(model: UnifiedMDCA) -> None:

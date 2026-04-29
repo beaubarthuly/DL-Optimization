@@ -66,6 +66,17 @@ print(f"Stage 2: {trainable_count(model):,} trainable parameters")
 
 lm = MDCALightningModule(model, stage=2, cfg=cfg)
 
+from src.data.datamodule import MDCADataModule
+universe_dict = OmegaConf.to_container(cfg.get("universe", cfg), resolve=True)
+dm = MDCADataModule(
+    cfg=cfg,
+    universe_dict=universe_dict,
+    processed_dir=ROOT / cfg.paths.data_processed,
+    train_end=cfg.get("train_end", "2024-06-30"),
+    val_end=cfg.get("val_end", "2024-12-31"),
+    stage=2,
+)
+
 ckpt_dir = str(ROOT / cfg.paths.checkpoints / "stage2")
 callbacks = [
     ModelCheckpoint(dirpath=ckpt_dir, monitor="val/loss", mode="min", save_top_k=2),
@@ -81,5 +92,4 @@ trainer = pl.Trainer(
     callbacks=callbacks,
 )
 
-print("\nReady to train Stage 2.")
-print("Wire a DataModule and call trainer.fit(lm, datamodule)")
+trainer.fit(lm, datamodule=dm)

@@ -166,7 +166,8 @@ class TemporalFusionTransformer(nn.Module):
         theta = self.enrichment(phi_all, c_e_bn)  # (B*N, T+tau, d)
 
         # --- Interpretable attention ---
-        psi_tilde, _ = self.attention(theta, causal_mask=True)  # (B*N, T+tau, d)
+        # phi_all is passed as the eq-27 skip residual (φ̃), per spec §2.7
+        psi_tilde, _ = self.attention(theta, phi_tilde=phi_all, causal_mask=True)  # (B*N, T+tau, d)
 
         # --- Quantile heads ---
         y_hat = self.quant_heads(psi_tilde)   # (B*N, Q, tau)

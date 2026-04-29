@@ -92,7 +92,7 @@ class MultimodalWindowDataset(Dataset):
         x_past = [
             self._data["ohlcv"][start:end_past],       # (T, N, 7)
             self._data["sentiment"][start:end_past],   # (T, N, 768)
-            self._data["onchain"][start:end_past],     # (T, N, 12)
+            self._data["onchain"][start:end_past],     # (T, N, 22)  — 11 features + 11 mask channels
             self._data["events"][start:end_past],      # (T, N, 32)
         ]
         # Reshape to (N, T, dim) convention expected by model

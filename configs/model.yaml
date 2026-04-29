@@ -5,8 +5,8 @@
 d: 128
 
 # Lookback window and forecast horizon (hours)
-T: 168   # 7 days of hourly data
-tau: 24  # predict next 24 hours
+T: 90    # 90-day lookback (daily resolution)
+tau: 7   # predict next 7 days (daily resolution)
 
 # Modalities
 M: 4     # OHLCV, Sentiment, On-chain, Events
@@ -14,7 +14,7 @@ M: 4     # OHLCV, Sentiment, On-chain, Events
 # Input feature dimensions per modality (eqs 1-4 in §2.1)
 dim_ohlcv: 7
 dim_sentiment: 768
-dim_onchain: 12
+dim_onchain: 22   # 11 features + 11 mask channels (zero-fill + mask per feature_mask.py)
 dim_events: 32
 dim_future: 6    # known future covariates
 dim_static: 16   # n_s (set to actual value when universe is known)

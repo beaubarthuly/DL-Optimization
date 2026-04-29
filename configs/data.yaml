@@ -2,8 +2,12 @@
 # Asset universe is in configs/universe/ — NOT here.
 
 # Temporal coverage for training data
-date_start: "2020-01-01"   # adjust to actual data availability
-date_end: "2025-12-31"
+date_start: "2020-01-01"
+date_end: "2026-04-26"
+
+# Dataset split boundaries (used by DataModule)
+train_end: "2024-06-30"   # end of training split
+val_end:   "2024-12-31"   # end of validation split; test = 2025-01-01 onwards
 
 # Walk-forward backtest split
 backtest:

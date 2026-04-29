@@ -58,7 +58,7 @@ class UnifiedMDCA(nn.Module):
         T: int = 168,
         tau: int = 24,
         M: int = 4,
-        dim_inputs: Sequence[int] = (7, 768, 12, 32),
+        dim_inputs: Sequence[int] = (7, 768, 22, 32),
         dim_future: int = 6,
         dim_static: int = 16,
         K: int = 3,
@@ -142,6 +142,7 @@ class UnifiedMDCA(nn.Module):
         # ── M1 ─────────────────────────────────────────────────────────────────
         tft_out = self.tft(x_past, x_future, s)
         e = tft_out["e"]                           # (B, N, d)
+        out["e"] = e
         out["y_hat"] = tft_out["y_hat"]            # (B, N, Q, tau)
         out["vsn_weights"] = tft_out["vsn_weights"]
 
@@ -172,6 +173,7 @@ class UnifiedMDCA(nn.Module):
             sigma_target=sngp_out["sigma_target"],
             drawdown=drawdown,
             l_base=l_base,
+            sigma2=sngp_out["sigma2"],
         )
         w_star = self.qp(
             mu=sngp_out["mu"],

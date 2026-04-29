@@ -27,20 +27,23 @@ class QuantileHeads(nn.Module):
         super().__init__()
         self.quantiles = list(quantiles)
         self.tau = tau
-        # One head per quantile; each head predicts all tau horizons at once
-        self.heads = nn.ModuleList([nn.Linear(d, tau) for _ in quantiles])
+        # One head per quantile; each outputs a scalar applied independently to each
+        # decoder step — eq 28: ŷ(q, t, τ) = W_q ψ̃(t, τ) + b_q
+        self.heads = nn.ModuleList([nn.Linear(d, 1) for _ in quantiles])
 
     def forward(self, psi_tilde: torch.Tensor) -> torch.Tensor:
         """
         psi_tilde: (B*N, T+tau, d)  — TFT output
 
-        We use only the last T positions (past context) to predict.
-        For multi-horizon we use all future positions of the decoder output.
-        Here we take the forecast-origin hidden state (position T-1) as input
-        and each head directly outputs tau horizon predictions.
+        Per eq 28: ŷ(q, t, τ) = W_q ψ̃(t, τ) + b_q
+        Each decoder position τ ∈ {1,...,τ} produces one horizon forecast.
+        The same W_q is shared across all horizons (weight-tying over time).
 
         Returns y_hat: (B*N, Q, tau)  where Q = len(quantiles)
         """
-        # Use the forecast-origin position (last encoder step)
-        h = psi_tilde[:, -self.tau - 1, :]  # (B*N, d)
-        return torch.stack([head(h) for head in self.heads], dim=1)  # (B*N, Q, tau)
+        # Decoder outputs: last tau positions of psi_tilde (positions T,...,T+tau-1)
+        dec = psi_tilde[:, -self.tau:, :]  # (B*N, tau, d)
+        # Each head: (B*N, tau, d) → (B*N, tau, 1) → (B*N, tau)
+        return torch.stack(
+            [head(dec).squeeze(-1) for head in self.heads], dim=1
+        )  # (B*N, Q, tau)

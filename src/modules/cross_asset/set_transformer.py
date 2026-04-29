@@ -6,7 +6,7 @@ SAB is the core of the Set Transformer. It is permutation-equivariant:
 SAB(πF) = π·SAB(F) for any permutation π.
 This is essential — portfolio weights should not depend on asset ordering.
 
-With N=25–53 assets, the O(N²) self-attention is trivially cheap (~2809 ops/layer).
+With N=25 assets, the O(N²) self-attention is trivially cheap (~625 ops/layer).
 """
 import torch
 import torch.nn as nn

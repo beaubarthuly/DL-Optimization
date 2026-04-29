@@ -1,0 +1,132 @@
+{
+  "coinmetrics_btc": {
+    "rows": 30,
+    "cols": [
+      "asset",
+      "time",
+      "AdrActCnt",
+      "CapMVRVCur",
+      "SplyCur",
+      "SplyCur-status-time",
+      "SplyCur-status",
+      "FlowInExUSD",
+      "FlowInExUSD-status-time",
+      "FlowInExUSD-status",
+      "FlowOutExUSD",
+      "FlowOutExUSD-status-time",
+      "FlowOutExUSD-status"
+    ],
+    "first": "2026-03-26",
+    "last": "2026-04-24",
+    "status": "ok"
+  },
+  "coinmetrics_eth": {
+    "rows": 30,
+    "cols": [
+      "asset",
+      "time",
+      "FlowInExUSD",
+      "FlowInExUSD-status-time",
+      "FlowInExUSD-status",
+      "FlowOutExUSD",
+      "FlowOutExUSD-status-time",
+      "FlowOutExUSD-status"
+    ],
+    "first": "2026-03-26",
+    "last": "2026-04-24",
+    "status": "ok"
+  },
+  "bic_btc_F2_tx_vol": {
+    "url_pattern": "https://bitinfocharts.com/comparison/sentbyaddress-<coin>.html",
+    "rows": 0,
+    "date_format": "no_data",
+    "status": "low_rows"
+  },
+  "bic_btc_F5_net_growth": {
+    "url_pattern": "https://bitinfocharts.com/comparison/newaddresses-<coin>.html",
+    "rows": 0,
+    "date_format": "no_data",
+    "status": "low_rows"
+  },
+  "binance_ohlcv": {
+    "status": "network_blocked",
+    "note": "Binance API unreachable from this network \u2014 likely geo-IP restriction. API is free and public; use VPN or cloud runner. Endpoint: GET https://api.binance.com/api/v3/klines"
+  },
+  "defillama_tvl": {
+    "rows": 2732,
+    "granularity": "daily",
+    "first": "2018-11-03",
+    "last": "2026-04-25",
+    "status": "ok"
+  },
+  "github_commits": {
+    "repo": "bitcoin/bitcoin",
+    "commits_30d": 100,
+    "rate_limit": "59/60",
+    "auth": "unauthenticated",
+    "status": "ok"
+  },
+  "coinmarketcal": {
+    "status": "skipped",
+    "reason": "no COINMARKETCAL_API_KEY in env"
+  },
+  "cm_recheck_TxTfrValAdjUSD": {
+    "status": "error",
+    "error": "Forbidden: The API key does not have permission to access this resource. API mes"
+  },
+  "cm_recheck_AdrNewCnt": {
+    "status": "error",
+    "error": "Forbidden: The API key does not have permission to access this resource. API mes"
+  },
+  "bic_btc_F2": {
+    "rows": 1827,
+    "first": "2020-01-01",
+    "last": "2024-12-31",
+    "status": "ok"
+  },
+  "bic_btc_F5": {
+    "rows": 1827,
+    "first": "2020-01-01",
+    "last": "2024-12-31",
+    "status": "ok"
+  },
+  "bic_eth_F2": {
+    "rows": 1827,
+    "status": "ok"
+  },
+  "url_pattern": "https://bitinfocharts.com/comparison/{metric}-{coin}.html",
+  "date_format": "[new Date(\"YYYY/MM/DD\"), value]",
+  "available_coins": [
+    "bitcoin",
+    "ethereum",
+    "litecoin",
+    "ripple",
+    "dogecoin",
+    "cardano",
+    "stellar",
+    "bnb",
+    "polkadot",
+    "solana",
+    "avalanche",
+    "chainlink",
+    "filecoin",
+    "cosmos"
+  ],
+  "kraken_csv": {
+    "api_reachable": true,
+    "xaut_pairs_found": [
+      "XAUTUSD",
+      "XAUTUSDT"
+    ],
+    "bulk_csv_url": "https://support.kraken.com/articles/360047124832",
+    "note": "Manual ZIP download required \u2014 no programmatic endpoint. OHLCVT 1h CSV per pair.",
+    "status": "manual_download"
+  },
+  "dune_schema": {
+    "status": "no_key_manual_check",
+    "known_issue": "labels.addresses deprecated in 2024",
+    "current_table": "labels.addresses still exists as view in DuneSQL as of 2025, but may have gaps",
+    "recommended_alternative": "Use hardcoded CEX wallet list in query (already done in dune_exchange_flows.sql \u2014 query does NOT use labels.addresses)",
+    "note": "dune_exchange_flows.sql uses explicit exchange_wallets CTE with hardcoded addresses \u2014 no dependency on labels table"
+  }
+}

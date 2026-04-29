@@ -1,0 +1,62 @@
+14:03:57 INFO Device: mps
+14:04:00 INFO Loading ElKulako/cryptobert onto mps ...
+14:04:00 INFO HTTP Request: HEAD https://huggingface.co/ElKulako/cryptobert/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+14:04:00 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ElKulako/cryptobert/9e37c910fe87727cb842a9ac55c6388256fe0f15/config.json "HTTP/1.1 200 OK"
+14:04:00 INFO HTTP Request: HEAD https://huggingface.co/ElKulako/cryptobert/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+14:04:00 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+14:04:00 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ElKulako/cryptobert/9e37c910fe87727cb842a9ac55c6388256fe0f15/tokenizer_config.json "HTTP/1.1 200 OK"
+14:04:00 INFO HTTP Request: GET https://huggingface.co/api/models/ElKulako/cryptobert/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+14:04:00 INFO HTTP Request: GET https://huggingface.co/api/models/ElKulako/cryptobert/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+14:04:00 INFO HTTP Request: HEAD https://huggingface.co/ElKulako/cryptobert/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+14:04:00 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ElKulako/cryptobert/9e37c910fe87727cb842a9ac55c6388256fe0f15/config.json "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 10773.84it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: ElKulako/cryptobert
+Key                        | Status     | 
+---------------------------+------------+-
+classifier.out_proj.bias   | UNEXPECTED | 
+classifier.dense.weight    | UNEXPECTED | 
+classifier.dense.bias      | UNEXPECTED | 
+classifier.out_proj.weight | UNEXPECTED | 
+pooler.dense.bias          | MISSING    | 
+pooler.dense.weight        | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+14:04:02 INFO Model loaded  hidden_size=768  device=mps
+14:04:02 INFO [1/25] Processing DOGE
+14:04:04 INFO DOGE — embedding 4069016 comments ...
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+17:48:21 INFO Device: mps
+17:48:24 INFO Loading ElKulako/cryptobert onto mps ...
+17:48:24 INFO HTTP Request: HEAD https://huggingface.co/ElKulako/cryptobert/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+17:48:24 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+17:48:24 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ElKulako/cryptobert/9e37c910fe87727cb842a9ac55c6388256fe0f15/config.json "HTTP/1.1 200 OK"
+17:48:24 INFO HTTP Request: HEAD https://huggingface.co/ElKulako/cryptobert/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+17:48:24 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ElKulako/cryptobert/9e37c910fe87727cb842a9ac55c6388256fe0f15/tokenizer_config.json "HTTP/1.1 200 OK"
+17:48:24 INFO HTTP Request: GET https://huggingface.co/api/models/ElKulako/cryptobert/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+17:48:24 INFO HTTP Request: GET https://huggingface.co/api/models/ElKulako/cryptobert/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+17:48:25 INFO HTTP Request: HEAD https://huggingface.co/ElKulako/cryptobert/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+17:48:25 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/ElKulako/cryptobert/9e37c910fe87727cb842a9ac55c6388256fe0f15/config.json "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 5464.98it/s]
+[transformers] [1mRobertaModel LOAD REPORT[0m from: ElKulako/cryptobert
+Key                        | Status     | 
+---------------------------+------------+-
+classifier.dense.bias      | UNEXPECTED | 
+classifier.out_proj.weight | UNEXPECTED | 
+classifier.dense.weight    | UNEXPECTED | 
+classifier.out_proj.bias   | UNEXPECTED | 
+pooler.dense.weight        | MISSING    | 
+pooler.dense.bias          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+17:48:26 INFO Model loaded  hidden_size=768  device=mps
+17:48:26 INFO [1/25] Processing DOGE
+17:48:26 INFO DOGE — embedding 4069016 comments (streaming 50000 rows/chunk) ...
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

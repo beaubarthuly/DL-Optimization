@@ -142,9 +142,10 @@ def test_safety_floors_clamp():
     # Try to push NN outputs below floors
     delta = torch.zeros(B)       # δ=0 → E_min should still be 0.20
     sigma_target = torch.full((B, N), 0.03)
+    sigma2 = torch.full((B, N), 0.01)  # σ²_i from SNGP — σ_i = 0.1
     drawdown = torch.zeros(B)
 
-    floored = apply_floors(delta, sigma_target, drawdown, l_base=0.005)
+    floored = apply_floors(delta, sigma_target, drawdown, l_base=0.005, sigma2=sigma2)
     assert (floored["E_min"] >= E_MIN_FLOOR - 1e-6).all()
     assert (floored["C_min"] >= C_MIN_FLOOR - 1e-6).all()
     assert (floored["pos_cap"] <= W_BAR + 1e-6).all()

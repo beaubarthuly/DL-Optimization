@@ -45,9 +45,10 @@ class PortfolioQPLayer(nn.Module):
         self,
         N: int,
         S: int,
-        sector_map: dict[str, list[int]],
-        defensive_idx: list[int],
-        gamma: torch.Tensor,
+        r: int = 10,
+        sector_map: dict[str, list[int]] | None = None,
+        defensive_idx: list[int] | None = None,
+        gamma: torch.Tensor | None = None,
         lambda_ret: float = 1.0,
         sector_caps: dict[str, float] | None = None,
         corr_pairs: list[tuple[int, int]] | None = None,
@@ -57,6 +58,11 @@ class PortfolioQPLayer(nn.Module):
         super().__init__()
         self.N = N
         self.S = S
+        self.r = r
+        sector_map = sector_map or {}
+        defensive_idx = defensive_idx or []
+        if gamma is None:
+            gamma = torch.zeros(N)
         self.sector_map = sector_map
         self.defensive_idx = defensive_idx
         self.lambda_ret = lambda_ret
@@ -68,12 +74,13 @@ class PortfolioQPLayer(nn.Module):
         corr_pairs = corr_pairs or []
 
         # Build CVXPY problem with parameters for differentiable inputs
-        self._build_cvxpy_problem(N, S, sector_map, defensive_idx, sector_caps, corr_pairs, pair_max, cvar_alpha)
+        self._build_cvxpy_problem(N, S, r, sector_map, defensive_idx, sector_caps, corr_pairs, pair_max, cvar_alpha)
 
     def _build_cvxpy_problem(
         self,
         N: int,
         S: int,
+        r: int,
         sector_map: dict[str, list[int]],
         defensive_idx: list[int],
         sector_caps: dict[str, float],
@@ -90,7 +97,7 @@ class PortfolioQPLayer(nn.Module):
 
         # Parameters (these are the differentiable inputs)
         mu_p = cp.Parameter(N, name="mu")                     # expected returns
-        L_p = cp.Parameter((N, 10), name="L")                 # low-rank cov factor (r=10)
+        L_p = cp.Parameter((N, r), name="L")                  # low-rank cov factor (rank r)
         sigma2_p = cp.Parameter(N, nonneg=True, name="sigma2") # diagonal variances
         w_prev_p = cp.Parameter(N, name="w_prev")             # previous weights
         r_scenarios_p = cp.Parameter((S, N), name="r_scen")   # historical return scenarios

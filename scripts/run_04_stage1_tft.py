@@ -63,6 +63,16 @@ print(f"Stage 1: {trainable_count(model):,} trainable parameters")
 
 lm = MDCALightningModule(model, stage=1, cfg=cfg)
 
+from src.data.datamodule import MDCADataModule
+dm = MDCADataModule(
+    cfg=cfg,
+    universe_dict=universe_dict,
+    processed_dir=ROOT / cfg.paths.data_processed,
+    train_end=cfg.get("train_end", "2024-06-30"),
+    val_end=cfg.get("val_end", "2024-12-31"),
+    stage=1,
+)
+
 ckpt_dir = args.ckpt_dir or str(ROOT / cfg.paths.checkpoints / "stage1")
 callbacks = [
     ModelCheckpoint(dirpath=ckpt_dir, monitor="val/loss", mode="min", save_top_k=2),
@@ -80,7 +90,4 @@ trainer = pl.Trainer(
     enable_progress_bar=True,
 )
 
-# TODO: wire real DataModule here — requires run_02_preprocess.py to complete
-print("\nReady to train Stage 1.")
-print("Wire a DataModule (src/data/dataset.py) and call trainer.fit(lm, datamodule)")
-print("or use the Makefile: make train-stage1 ARGS='--universe=prod --compute=single_gpu'")
+trainer.fit(lm, datamodule=dm)
