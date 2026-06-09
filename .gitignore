@@ -21,10 +21,13 @@ venv/
 env/
 .env
 
-# Data — never commit raw or processed data
-data/raw/
+# Data — raw per-asset CSVs and processed tensors are committed;
+#         reddit dump (3.2 GB) and interim scratch files are excluded.
+data/raw/reddit/
 data/interim/
-data/processed/
+
+# Claude Code local settings (machine-specific)
+.claude/
 
 # Model artifacts
 checkpoints/
