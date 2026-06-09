@@ -28,6 +28,11 @@
   fonttitle=\bfseries, title={Why This Is Necessary}, #1
 }
 
+\newtcolorbox{designbox}[1][]{
+  colback=orange!4, colframe=orange!50!black,
+  fonttitle=\bfseries, title={Our Design Choices}, #1
+}
+
 % === Math shortcuts ===
 \newcommand{\R}{\mathbb{R}}
 \newcommand{\E}{\mathbb{E}}
@@ -64,7 +69,7 @@ This document presents the complete mathematical specification of an end-to-end 
 \section{Architecture Overview}
 % ============================================================================
 
-The architecture consists of six modules arranged in a pipeline. Let $N = 53$ denote the number of assets (48 crypto tokens, 2 gold-backed tokens, 3 stablecoins), $T$ the lookback window (how many past time steps the model sees), $\tau$ the forecast horizon (how many future steps it predicts), and $d$ the shared hidden dimension that all modalities are projected into.
+The architecture consists of six modules arranged in a pipeline. Let $N = 25$ denote the number of assets (22 crypto tokens across seven sectors: L1 chains, DeFi, Meme, Infrastructure, Payments, and Exchange; plus 2 gold-backed tokens [PAXG, XAUT] and 1 stablecoin [DAI]), $T$ the lookback window (how many past time steps the model sees), $\tau$ the forecast horizon (how many future steps it predicts), and $d$ the shared hidden dimension that all modalities are projected into.
 
 The first two modules run independently for each asset using shared neural network weights. In other words, the same network processes Bitcoin as processes Ethereum, just with different input data. The last four modules operate across all assets jointly, which is where the architecture reasons about cross-asset relationships and ultimately makes the portfolio decision.
 
@@ -192,122 +197,258 @@ The first two modules run independently for each asset using shared neural netwo
 
 \begin{paperbox}
 \begin{itemize}[leftmargin=1em, itemsep=0pt]
-    \item Lim, B., Ar{\i}k, S.\"{O}., Loeff, N., Pfister, T. (2021). ``Temporal Fusion Transformers for Interpretable Multi-Horizon Time Series Forecasting.'' \textit{International Journal of Forecasting}, 37(4), 1748--1764.
-    \item Vaswani, A. et al.\ (2017). ``Attention Is All You Need.'' \textit{NeurIPS}.
-    \item Dauphin, Y. et al.\ (2017). ``Language Modeling with Gated Convolutional Networks.'' \textit{ICML}.
+    \item Lim, B., Ar{\i}k, S.\"{O}., Loeff, N., Pfister, T. (2021). ``Temporal Fusion Transformers for Interpretable Multi-Horizon Time Series Forecasting.'' \textit{Int.\ J.\ Forecasting}, 37(4), 1748--1764. \textbf{[Core architecture for this module.]}
+    \item Vaswani, A. et al.\ (2017). ``Attention Is All You Need.'' \textit{NeurIPS}. \textbf{[Multi-head attention used in the temporal self-attention sublayer.]}
+    \item Dauphin, Y. et al.\ (2017). ``Language Modeling with Gated Convolutional Networks.'' \textit{ICML}. \textbf{[Gated Linear Unit (GLU) inside every GRN block.]}
+    \item El-Kulako (2022). CryptoBERT (\texttt{ElKulako/cryptobert}, HuggingFace). \textbf{[RoBERTa-base fine-tuned on crypto text; source of the 768-dim daily sentiment embeddings.]}
+    \item Che, Z. et al.\ (2018). ``Recurrent Neural Networks for Multivariate Time Series with Missing Values.'' \textit{Scientific Reports}. \textbf{[Zero-fill-plus-mask scheme for sparse on-chain data, adapted for the 22-dim on-chain channel.]}
+    \item \textit{Rejected alternatives:} N-BEATS (Oreshkin et al., 2020) --- univariate only, no multi-modal or static covariate support; PatchTST (Nie et al., 2023) --- no native handling of known future inputs or static metadata; vanilla Transformer (Vaswani et al., 2017) --- treats all input positions identically, cannot distinguish observed-past from known-future inputs.
 \end{itemize}
 \end{paperbox}
+
+\begin{motivationbox}
+Crypto returns are driven by signals that vary in frequency, completeness, and predictive horizon. Price data arrives every hour; on-chain metrics are daily; event data is sparse and calendar-driven. A plain Transformer sees all inputs as equal tokens and has no mechanism to handle known future inputs (e.g.\ scheduled halvings, token unlocks, expiry dates) or asset-level metadata. TFT was chosen because it was designed precisely for this mixed-input setting: it learns which inputs matter at which timesteps through a variable selection network, uses an LSTM-style encoder to capture local temporal dynamics, and conditions every component on static asset metadata. No other architecture in the open literature handles all four of our input types---past-observed, known-future, static, and sparse---within a single coherent framework.
+\end{motivationbox}
+
+\begin{designbox}
+The TFT is applied independently to each of the $N$ assets using \emph{shared weights across assets}. This is our design choice. It enforces permutation equivariance (the model has no asset-identity bias), reduces the parameter count relative to per-asset networks, and allows generalization to assets added after training. The per-asset temporal summary $\bm{e}_i$ (the final decoder hidden state) is our chosen interface to Module 2; Lim et al.\ use the decoder states solely for quantile prediction and do not pass them downstream. The specific feature set---particularly the 22-dim on-chain representation (11 features paired with 11 binary mask indicators)---is our own.
+\end{designbox}
 
 \subsection{Input Representation}
 For each asset $i \in \{1, \ldots, N\}$ at each past time step $t \in \{t_0 - T, \ldots, t_0\}$:
 \begin{align}
-    \bx_t^{(1)} &\in \R^{7} && \text{(OHLCV: open, high, low, close, volume, VWAP, trades)} \\
-    \bx_t^{(2)} &\in \R^{768} && \text{(CryptoBERT sentiment embedding)} \\
-    \bx_t^{(3)} &\in \R^{12} && \text{(On-chain: active addresses, TVL, exchange flows, \ldots)} \\
-    \bx_t^{(4)} &\in \R^{32} && \text{(Event embedding: type + temporal proximity)}
+    \bx_t^{(1)} &\in \R^{7} && \text{(OHLCV: open, high, low, close, volume, VWAP, trade count)} \\
+    \bx_t^{(2)} &\in \R^{768} && \text{(CryptoBERT daily mean-pooled embedding)} \\
+    \bx_t^{(3)} &\in \R^{22} && \parbox[t]{0.42\textwidth}{(On-chain: 11 features + 11 binary mask channels.\\
+        Features: active addresses, tx volume USD, exchange\\
+        inflow, exchange outflow, network growth, MVRV ratio,\\
+        NVT ratio, velocity, supply on exchanges, TVL,\\
+        dev activity. Mask $= 1$ iff the feature was observed.)} \\
+    \bx_t^{(4)} &\in \R^{32} && \text{(Event embedding: event type + temporal proximity)}
 \end{align}
 Known future inputs: $\bx_t^{(\text{future})} \in \R^{6}$. Static covariates: $\bs_i \in \R^{n_s}$.
 
-Each modality is projected to hidden dim $d$:
+The zero-fill-plus-mask scheme for the on-chain features follows Che et al.\ (2018), adapted to our feature set. The mask channel allows the VSN to downweight imputed values rather than treating them as true signal---important for assets like PAXG and XAUT that have sparse on-chain coverage.
+
+Each modality is projected independently to hidden dimension $d$:
 \begin{equation}
     \bm{\xi}_t^{(j)} = \bm{W}_j \bx_t^{(j)} + \bm{b}_j \in \R^d
 \end{equation}
 
 \subsection{Gated Residual Network (GRN)}
+The GRN is taken directly from Lim et al.\ (2021):
 \begin{align}
     \bm{\eta}_2 &= \ELU(\bm{W}_2 \bm{a} + \bm{W}_3 \bc + \bm{b}_2) \\
     \bm{\eta}_1 &= \bm{W}_1 \bm{\eta}_2 + \bm{b}_1 \\
     \text{GRN}(\bm{a}, \bc) &= \LayerNorm(\bm{a} + \text{GLU}(\bm{\eta}_1)) \\
     \text{GLU}(\bm{\gamma}) &= \sigma(\bm{W}_4 \bm{\gamma} + \bm{b}_4) \odot (\bm{W}_5 \bm{\gamma} + \bm{b}_5)
 \end{align}
+The GLU (Dauphin et al., 2017) acts as a learned gate that suppresses irrelevant nonlinear components. The skip connection and LayerNorm stabilize gradients during Stage 3, where backpropagation traverses the full six-module depth.
 
 \subsection{Variable Selection Network (VSN)}
+From Lim et al.\ (2021):
 \begin{align}
     \bm{v}_t &= \softmax(\text{GRN}_v(\bm{\Xi}_t, \bc_s)) \in \R^M \\
     \tilde{\bm{\xi}}_t &= \sum_{j=1}^{M} v_t^{(j)} \, \text{GRN}_{\xi^{(j)}}(\bm{\xi}_t^{(j)}) \in \R^d
 \end{align}
+The weights $\bm{v}_t$ are interpretable: they reveal which modalities the model relies on per timestep. We use them post-hoc to verify that the model downweights sentiment for assets with sparse Reddit coverage and downweights on-chain metrics for meme tokens with no meaningful blockchain footprint.
 
 \subsection{LSTM Encoder--Decoder}
-States initialized from static context: $\bm{h}_0 = \bc_h$, $\bc_0 = \bc_c$.
+States initialized from static context (Lim et al., 2021): $\bm{h}_0 = \bc_h$, $\bc_0 = \bc_c$.
 Gated skip: $\tilde{\phi}(t,n) = \LayerNorm(\tilde{\bm{\xi}}_{t+n} + \text{GLU}(\phi(t,n)))$.
 
 \subsection{Static Enrichment}
 $\theta(t,n) = \text{GRN}_\theta(\tilde{\phi}(t,n), \bc_e)$
 
 \subsection{Interpretable Multi-Head Attention}
-Shared value weights $\bm{W}_V$ across heads; averaged attention $\tilde{A}$ is interpretable.
+We use the interpretable attention variant from Lim et al.\ (2021), which shares value weights $\bm{W}_V$ across heads and averages attention scores to produce a single interpretable matrix $\tilde{A}$. Standard MHA with per-head value weights would give marginally more capacity but would eliminate the per-timestep attention maps we use for debugging and regime-slice evaluation.
 
 \subsection{Quantile Outputs}
 $\hat{y}(q, t, \tau) = \bm{W}_q \tilde{\psi}(t,\tau) + b_q$, $q \in \{0.1, 0.5, 0.9\}$.
-Per-asset temporal embedding: $\bm{e}_i = \tilde{\psi}(t_0, 0) \in \R^d$.
+
+Per-asset temporal embedding (our interface to Module 2): $\bm{e}_i = \tilde{\psi}(t_0, 0) \in \R^d$. Using the final decoder hidden state directly---rather than projecting to a separate embedding---means $\bm{e}_i$ carries the same representation used for quantile prediction, aligning the forecasting and portfolio objectives without an additional projection layer.
 
 % ============================================================================
 \section{Module 2: Cross-Modal Fusion}
 \label{sec:fusion}
 % ============================================================================
 
+\begin{paperbox}
+\begin{itemize}[leftmargin=1em, itemsep=0pt]
+    \item Vaswani, A. et al.\ (2017). ``Attention Is All You Need.'' \textit{NeurIPS}. \textbf{[MHA mechanism for cross-modal interaction.]}
+    \item Lu, J. et al.\ (2019). ``ViLBERT: Pretraining Task-Agnostic Visiolinguistic Representations.'' \textit{NeurIPS}. \textbf{[Established the pattern of modality-specific tokens interacting via attention; we adapt the concept to financial time series.]}
+    \item \textit{Rejected alternative:} feature concatenation --- collapses all four modalities into one vector, losing modality identity and forcing the downstream network to recover which portions of a large fused vector correspond to which data source, with no inductive bias to help.
+\end{itemize}
+\end{paperbox}
+
+\begin{motivationbox}
+The TFT's VSN already fuses modalities at each timestep by weighted summation---a local operation that decides, hour by hour, which modality to trust more. Module 2 asks a different question at a higher level: given the full $T$-step summary for asset $i$, do the four modalities tell a consistent story, and if not, which one should dominate? Simple concatenation loses modality identity and puts this burden on a dense layer with no relevant inductive structure. Cross-modal attention, popularized in vision--language models (Lu et al., 2019), lets each modality's representation attend to the others, surfacing agreements and conflicts while preserving each modality's internal structure.
+\end{motivationbox}
+
+\begin{designbox}
+The specific design---temporal averages as modality tokens, self-attention across those tokens, and a gated residual merge with $\bm{e}_i$---is our own. ViLBERT uses learned \texttt{[CLS]} tokens and separate transformer streams per modality; we use temporal averages because our sequences are short ($T=168$) and the mean is already a meaningful temporal summary that requires no additional parameters. The gated residual merge with $\bm{e}_i$ is our addition: it lets the model bypass cross-modal fusion entirely when the TFT summary is already sufficient, preventing unnecessary information loss for assets where all four modalities agree.
+\end{designbox}
+
 Modality tokens: $\bm{m}_i^{(j)} = \frac{1}{T}\sum_t \tilde{\bm{\xi}}_t^{(j)} \in \R^d$.
-Cross-modal attention: $[\bm{r}_i^{(1)},\ldots] = \text{MHA}(\hat{\bm{M}}_i, \hat{\bm{M}}_i, \hat{\bm{M}}_i)$.
-Gated combine: $\bm{f}_i = \LayerNorm(g_i \odot \bm{r}_i^{(\text{pool})} + (1-g_i) \odot \bm{e}_i)$.
+Cross-modal attention (Vaswani et al., 2017): $[\bm{r}_i^{(1)},\ldots,\bm{r}_i^{(M)}] = \text{MHA}(\hat{\bm{M}}_i, \hat{\bm{M}}_i, \hat{\bm{M}}_i)$.
+Gated combine (our design): $\bm{f}_i = \LayerNorm\!\left(g_i \odot \bm{r}_i^{(\text{pool})} + (1-g_i) \odot \bm{e}_i\right)$.
 
 % ============================================================================
 \section{Module 3: Cross-Asset Interaction}
 \label{sec:cross_asset}
 % ============================================================================
 
+\begin{paperbox}
+\begin{itemize}[leftmargin=1em, itemsep=0pt]
+    \item Wang, X. et al.\ (2019). ``Heterogeneous Graph Attention Network.'' \textit{WWW 2019}. \textbf{[HAN architecture for the graph-based path.]}
+    \item Lee, J. et al.\ (2019). ``Set Transformer: A Framework for Attention-Based Permutation-Invariant Neural Networks.'' \textit{ICML}. \textbf{[SAB block for the set-based path.]}
+    \item \textit{Rejected alternatives:} GCN (Kipf \& Welling, 2017) --- homogeneous graph, cannot distinguish sector edges from protocol-dependency edges or liquidity edges, which are structurally distinct relationships; Set Transformer alone --- ignores known structural relationships entirely; HAN alone --- cannot capture latent correlations not yet encoded in the adjacency matrix.
+\end{itemize}
+\end{paperbox}
+
+\begin{motivationbox}
+Assets interact through two distinct channels. The first is structural and known in advance: a DeFi token's settlement depends on Ethereum (protocol dependency), sector peers tend to co-move, and assets sharing AMM liquidity pools affect each other's slippage. The second is latent and time-varying: novel inter-market relationships---such as BTC--gold correlation during risk-off events, or meme-token contagion during retail sentiment spikes---emerge and decay continuously and cannot be pre-specified in a static adjacency matrix. A graph network encodes the first channel well but misses the second. Self-attention over all assets encodes the second but throws away known structure. We run both in parallel and learn to gate between them.
+\end{motivationbox}
+
+\begin{designbox}
+The four edge types in the heterogeneous graph are our design, motivated by crypto market microstructure: sector co-membership, protocol dependency (ERC-20 tokens sharing Ethereum settlement), empirical correlation (computed from training-window return data by \texttt{run\_03\_build\_graph.py} using threshold $\tau_\rho = 0.75$), and shared liquidity pools. The gated combination of HAN and SAB outputs with a residual skip from $\bm{f}_i$ is our contribution; neither Wang et al.\ (2019) nor Lee et al.\ (2019) propose this hybrid. The skip connection prevents the cross-asset module from degrading performance when the graph is sparse or uninformative---for example, for newly listed assets with no established correlation edges.
+\end{designbox}
+
 Edge types: $\mathcal{E} \in \{\text{sector, protocol\_dep, correlation, liquidity}\}$.
 
-HAN node-level: $\alpha_{ij}^{(e)} = \text{softmax}_{j}(\text{LeakyReLU}(\bm{a}_e^\top[\bm{W}_e\bm{f}_i;\bm{W}_e\bm{f}_j]))$.
-HAN semantic: $\bm{z}_i^{(\text{HAN})} = \sum_e \beta_i^{(e)} \bm{z}_i^{(e)}$.
-SAB: $\text{SAB}(\bm{F}) = \LayerNorm(\LayerNorm(\bm{F}+\text{MHA}(\bm{F},\bm{F},\bm{F}))+\text{rFF})$.
-Gated combine + skip: $\bm{c}_i = \LayerNorm(\bm{g}_i \odot \bm{z}_i^{(\text{HAN})} + (1-\bm{g}_i) \odot \bm{z}_i^{(\text{Set})} + \bm{f}_i)$.
+HAN node-level attention (Wang et al., 2019):
+\begin{equation}
+    \alpha_{ij}^{(e)} = \text{softmax}_{j}\!\left(\text{LeakyReLU}\!\left(\bm{a}_e^\top\!\left[\bm{W}_e\bm{f}_i;\bm{W}_e\bm{f}_j\right]\right)\right)
+\end{equation}
+HAN semantic attention (Wang et al., 2019): $\bm{z}_i^{(\text{HAN})} = \sum_e \beta_i^{(e)} \bm{z}_i^{(e)}$, where $\beta_i^{(e)}$ weights edge types by their relevance to asset $i$.
+
+Set Attention Block (Lee et al., 2019): $\text{SAB}(\bm{F}) = \LayerNorm\!\left(\LayerNorm\!\left(\bm{F}+\text{MHA}(\bm{F},\bm{F},\bm{F})\right)+\text{rFF}\right)$.
+
+Gated combine with skip (our design):
+\begin{equation}
+    \bm{c}_i = \LayerNorm\!\left(\bm{g}_i \odot \bm{z}_i^{(\text{HAN})} + (1-\bm{g}_i) \odot \bm{z}_i^{(\text{Set})} + \bm{f}_i\right)
+\end{equation}
 
 % ============================================================================
 \section{Module 4: Regime-Aware Mixture of Experts}
 \label{sec:mmoe}
 % ============================================================================
 
-$K=3$ experts; gate: $\bm{g} = \softmax(\bm{W}_g[\bm{\rho};\bar{\bm{c}}]) \in \R^K$.
-$\bm{a}_i = \sum_k g_k E_k(\bm{c}_i)$.
-Balance loss: $\mathcal{L}_{\text{balance}} = \lambda_{\text{bal}} \cdot K \cdot \text{Var}(\bm{g})$.
+\begin{paperbox}
+\begin{itemize}[leftmargin=1em, itemsep=0pt]
+    \item Ma, J. et al.\ (2018). ``Modeling Task Relationships in Multi-task Learning with Multi-gate Mixture-of-Experts.'' \textit{KDD}. \textbf{[MMoE architecture; we repurpose it from multi-task learning to single-task regime adaptation.]}
+    \item \textit{Rejected alternatives:} single shared MLP --- must represent all market regimes with identical parameters, which degrades performance in each; hard regime classifier followed by separate per-regime networks --- requires correct regime labeling upfront, cannot handle regime transitions, and prevents gradient sharing across regimes.
+\end{itemize}
+\end{paperbox}
+
+\begin{motivationbox}
+Cryptocurrency markets exhibit qualitatively different signal structure across regimes. During bull markets, momentum signals dominate and cross-asset correlations rise toward one. During bear markets, liquidity flight makes on-chain exchange inflows and funding rates the leading predictors. During low-volatility consolidation, mean-reversion effects emerge that are actively harmful to momentum-based strategies. A single shared network must simultaneously represent all three behaviors, which degrades performance in each. A mixture of experts allows soft specialization: different experts can develop different internal representations, and the gating network learns to route each sample to the most appropriate combination.
+\end{motivationbox}
+
+\begin{designbox}
+Ma et al.\ (2018) use MMoE for multi-task learning across correlated supervised tasks. We repurpose it for single-task regime routing: all $K=3$ experts share the same output interface but develop different internal representations. The key extension is ours: we condition the gate explicitly on observable regime features $\bm{\rho}$ (realized volatility, BTC dominance, funding rates, market breadth) rather than inferring regime implicitly from the asset embeddings alone. This means the gate can respond to macroeconomic conditions even when asset-level signals are ambiguous---for example, when BTC dominance spikes but individual altcoin embeddings are mixed. The balance loss below is our addition to prevent expert collapse, a failure mode not addressed in Ma et al.
+\end{designbox}
+
+$K=3$ experts; gate conditioned on regime features and mean asset embedding (Ma et al., 2018):
+\begin{equation}
+    \bm{g} = \softmax\!\left(\bm{W}_g\!\left[\bm{\rho};\bar{\bm{c}}\right]\right) \in \R^K, \qquad \bm{a}_i = \sum_{k=1}^K g_k \, E_k(\bm{c}_i)
+\end{equation}
+
+Balance loss (our design, prevents expert collapse):
+\begin{equation}
+    \mathcal{L}_{\text{balance}} = \lambda_{\text{bal}} \cdot K \cdot \mathrm{Var}(\bm{g})
+\end{equation}
 
 % ============================================================================
 \section{Module 5: SNGP Uncertainty Quantification}
 \label{sec:sngp}
 % ============================================================================
 
-Spectral norm: $\bar{\bm{W}} = \bm{W}/\|\bm{W}\|_\sigma$.
-RFF: $\phi(\bm{a}_i) = \sqrt{2/D_\text{RF}}\cos(\bm{W}_\text{RF}\bm{h}_i + \bm{b}_\text{RF})$.
-Outputs: $\mu_i = \bm{\beta}^\top\phi(\bm{a}_i)$; $\sigma_i^2 = \text{softplus}(\cdot)$; $\bm{\ell}_i \in \R^r$.
-Covariance: $\bm{\Sigma} = \bm{L}\bm{L}^\top + \diag(\bm{\sigma}^2)$ (PSD by construction).
-Constraint head: $\delta \in [0,1]$; $\sigma_{\text{target},i} \in [0.01, 0.05]$.
+\begin{paperbox}
+\begin{itemize}[leftmargin=1em, itemsep=0pt]
+    \item Liu, J.Z. et al.\ (2020). ``Simple and Principled Uncertainty Estimation with Deterministic Deep Learning via Distance Awareness.'' \textit{NeurIPS}. \textbf{[SNGP: spectral normalization + GP output layer with RFF approximation.]}
+    \item Miyato, T. et al.\ (2018). ``Spectral Normalization for Generative Adversarial Networks.'' \textit{ICLR}. \textbf{[Spectral norm constraint to preserve Lipschitz continuity through the network.]}
+    \item \textit{Rejected alternatives:} plain Gaussian output head --- $\sigma^2$ is uncalibrated and does not shrink near training data or expand for out-of-distribution inputs, making it unreliable as a risk signal; MC Dropout (Gal \& Ghahramani, 2016) --- requires multiple stochastic forward passes at inference, incompatible with a single deterministic QP solve; Deep Ensembles (Lakshminarayanan et al., 2017) --- best-in-class calibration but requires $5\times$ the compute and parameter budget.
+\end{itemize}
+\end{paperbox}
+
+\begin{motivationbox}
+The portfolio optimizer needs calibrated uncertainty: the risk term $\bw^\top\bm{\Sigma}\bw$ is only meaningful if $\bm{\Sigma}$ reflects genuine predictive uncertainty rather than in-distribution overconfidence. Standard neural networks are known to be overconfident on out-of-distribution inputs, which in a portfolio context means the model takes its largest positions precisely when its predictions are least reliable. SNGP (Liu et al., 2020) addresses this by preserving the geometry of the input space through the network via spectral normalization, so that points far from the training distribution remain far in the feature space, and using a Gaussian process output layer whose predictive variance naturally increases with distance from training data. Critically, SNGP requires only a single forward pass, making it directly compatible with the deterministic QP solve in Module 6.
+\end{motivationbox}
+
+\begin{designbox}
+The core SNGP mechanism is from Liu et al.\ (2020). We extend it in two ways that do not appear in the original paper. First, we output the low-rank covariance factor $\bm{L} \in \R^{N \times r}$ by treating SNGP's per-asset uncertainty as diagonal components and learning cross-asset structure through a shared factor: $\bm{\Sigma} = \bm{L}\bm{L}^\top + \diag(\bm{\sigma}^2)$, which is positive semi-definite by construction and exactly the form required by the QP risk term. Second, we add two output heads that are entirely our design: the defensive intensity $\delta \in [0,1]$ and the per-asset volatility target $\bm{\sigma}_{\text{target}} \in [0.01, 0.05]^N$. These feed the adaptive safety floors in Module 6 and allow the uncertainty estimate to modulate the optimizer's risk budget directly.
+\end{designbox}
+
+Spectral normalization (Miyato et al., 2018): $\bar{\bm{W}} = \bm{W} / \|\bm{W}\|_\sigma$.
+RFF approximation to GP kernel (Liu et al., 2020): $\phi(\bm{a}_i) = \sqrt{2/D_\text{RF}}\cos(\bm{W}_\text{RF}\bm{h}_i + \bm{b}_\text{RF})$.
+Outputs (Liu et al., 2020): $\mu_i = \bm{\beta}^\top\phi(\bm{a}_i)$; $\sigma_i^2 = \text{softplus}(\cdot)$; $\bm{\ell}_i \in \R^r$.
+Covariance (our construction): $\bm{\Sigma} = \bm{L}\bm{L}^\top + \diag(\bm{\sigma}^2)$, PSD by construction.
+Constraint heads (our design): $\delta \in [0,1]$; $\sigma_{\text{target},i} \in [0.01, 0.05]$.
 
 % ============================================================================
 \section{Module 6: Defensive Portfolio Optimization}
 \label{sec:qp}
 % ============================================================================
 
-$\min_\bw \; \bw^\top\bm{\Sigma}\bw - \lambda\bmu^\top\bw + \sum_i \gamma_i|w_i - w_i^\text{prev}|$
+\begin{paperbox}
+\begin{itemize}[leftmargin=1em, itemsep=0pt]
+    \item Agrawal, A. et al.\ (2019). ``Differentiable Convex Optimization Layers.'' \textit{NeurIPS}. \textbf{[CVXPYLayers: implicit KKT differentiation enabling end-to-end decision training.]}
+    \item Rockafellar, R.T., Uryasev, S. (2000). ``Optimization of Conditional Value-at-Risk.'' \textit{J.\ Risk}, 2(3), 21--42. \textbf{[CVaR linearization via auxiliary variables; constraint C6.]}
+    \item Markowitz, H. (1952). ``Portfolio Selection.'' \textit{J.\ Finance}, 7(1), 77--91. \textbf{[Mean-variance objective.]}
+    \item \textit{Rejected alternatives:} predict-then-optimize (two-stage) --- the forecast loss does not measure decision quality; a forecast error that does not change the optimal allocation is penalized the same as one that does; SPO+ (Elmachtoub \& Grigas, 2022) --- designed for linear programs, does not extend to the quadratic risk term.
+\end{itemize}
+\end{paperbox}
 
-\textbf{Constraints C1--C7:} net exposure (adaptive $E_\min$), long-only, vol-scaled position limits,
-sector caps, defensive floor ($C_\min = \max(0.05, 0.40\delta)$), CVaR (Rockafellar--Uryasev),
-correlated pair limit ($\tau=0.75$, $P_\max=0.20$).
+\begin{motivationbox}
+A model that predicts returns well and a model that makes good portfolio decisions are not the same thing. A forecast error of $\epsilon$ on an asset that receives near-zero weight costs almost nothing in realized returns; the same error on a heavily weighted asset costs real money. Standard training losses---MSE, pinball---treat these identically. The only way to align the training objective with the actual performance metric is to place the portfolio optimizer \emph{inside} the forward pass and differentiate the portfolio loss through it. CVXPYLayers (Agrawal et al., 2019) achieves this via implicit differentiation through the KKT optimality conditions: at the optimal solution $\bw^*$, the partial derivatives of $\bw^*$ with respect to the problem parameters ($\bmu$, $\bm{L}$, $\bm{\sigma}^2$) can be computed analytically without re-solving the QP.
+\end{motivationbox}
 
-\textbf{Safety floors (hardcoded, NN cannot override):}
-$\bar{w}=0.15$, $C_\min^\text{floor}=0.05$, $D_\text{threshold}=0.25$, $L_\text{base}^\text{floor}=0.005$, $E_\min^\text{floor}=0.20$.
+\begin{designbox}
+The mean-variance objective (Markowitz, 1952) and CVaR constraint (Rockafellar \& Uryasev, 2000) are standard. The transaction cost linearization via auxiliary variables $t_i \geq |w_i - w_i^{\text{prev}}|$ is a well-known LP reformulation. Everything else in the constraint set is our design, motivated by crypto market structure:
+\begin{itemize}[itemsep=2pt]
+    \item \textbf{C1 (adaptive net exposure $E_{\min}$)}: controlled by $\delta$ from Module 5; the network can tighten the long floor during predicted crises.
+    \item \textbf{C3 (volatility-scaled position caps)}: $\bar{w}_i = \min\!\left(\bar{w},\, \sigma_{\text{target},i} / \sigma_i\right)$; assets whose realized volatility exceeds their target receive a tighter cap.
+    \item \textbf{C5 (defensive floor)}: $C_{\min} = \max\!\left(C_{\min}^{\text{floor}},\; 0.40\,\delta\right)$; the network forces larger allocations to PAXG/XAUT/DAI during high-uncertainty periods.
+    \item \textbf{C6 (CVaR drawdown trigger)}: the CVaR loss budget $L_{\max}$ tightens mechanically when portfolio drawdown exceeds $D_{\text{threshold}} = 0.25$, regardless of $\delta$.
+\end{itemize}
+The five safety floor constants are \texttt{Final} in \texttt{src/modules/optimization/safety\_floors.py} and cannot be overridden by any NN output or config value. The network can tighten them via $\delta$ and $\bm{\sigma}_{\text{target}}$, but never loosen them.
+\end{designbox}
+
+Objective (Markowitz, 1952; Rockafellar \& Uryasev, 2000):
+\begin{equation}
+    \min_\bw \; \bw^\top\bm{\Sigma}\bw \;-\; \lambda\bmu^\top\bw \;+\; \sum_i \gamma_i\,|w_i - w_i^\text{prev}|
+\end{equation}
+
+\noindent\textbf{Constraints C1--C7:} adaptive net exposure floor $E_{\min}$ and upper bound $\leq 1$ (C1), long-only $w_i \geq 0$ (C2), volatility-scaled position caps $w_i \leq \bar{w}_i$ (C3), sector exposure limits (C4), defensive asset floor $C_{\min}$ on $\sum_{i \in \mathcal{D}} w_i$ (C5), CVaR budget constraint via Rockafellar--Uryasev linearization (C6), correlated pair limit $w_i + w_j \leq P_{\max} = 0.20$ for $\rho_{ij} > 0.75$ (C7).
+
+\textbf{Safety floors (hardcoded; NN cannot override):}
+$\bar{w}=0.15$, $C_{\min}^{\text{floor}}=0.05$, $D_{\text{threshold}}=0.25$, $L_{\text{base}}^{\text{floor}}=0.005$, $E_{\min}^{\text{floor}}=0.20$.
 
 % ============================================================================
 \section{Training Protocol}
 \label{sec:training}
 % ============================================================================
 
-\textbf{Stage 1} (TFT only): pinball loss $\mathcal{L}_1$; AdamW lr=$10^{-3}$, clip=1.0, $\sim$50 epochs.
+Training proceeds in three stages. Each stage unfreezes additional modules and shifts the loss toward the decision objective. The staged approach is necessary because the regret loss in Stage 3 requires the QP to produce non-trivial weights, which in turn requires reasonable upstream predictions, which requires the TFT encoder to have already converged.
 
-\textbf{Stage 2} (fusion/cross-asset/MMoE/SNGP): MSE + contrastive + balance; lr=$5\times10^{-4}$, $\sim$30 epochs.
+\textbf{Stage 1} (Module 1 only; Modules 2--6 frozen): pinball loss $\mathcal{L}_1$ at $q \in \{0.1, 0.5, 0.9\}$; AdamW lr=$10^{-3}$, gradient clip=1.0, $\sim$50 epochs.
 
-\textbf{Stage 3} (all modules): regret loss $\mathcal{L}_3 = \mathcal{L}_\text{regret} + 0.1\mathcal{L}_\text{MSE} + 0.05\mathcal{L}_\text{quantile} + \mathcal{L}_\text{balance}$; lr=$10^{-4}$, clip=0.5, $\sim$20 epochs.
+\textbf{Stage 2} (Modules 2--5; TFT input projections frozen): MSE on $\bmu$ + contrastive loss on modality tokens + balance loss; lr=$5\times10^{-4}$, $\sim$30 epochs. TFT input projections remain frozen to preserve the learned variable selection weights; the TFT encoder is fine-tuned through the shared-weight path.
 
-\textbf{Evaluation}: rolling walk-forward; Sharpe, Max Drawdown, Calmar; Diebold-Mariano significance; regime-specific slices (2020-03, 2021-05, 2022-11).
+\textbf{Stage 3} (all modules, including Module 6):
+\begin{equation}
+    \mathcal{L}_3 = \mathcal{L}_\text{regret} + 0.1\,\mathcal{L}_\text{MSE} + 0.05\,\mathcal{L}_\text{quantile} + \mathcal{L}_\text{balance}
+\end{equation}
+lr=$10^{-4}$, gradient clip=0.5, $\sim$20 epochs. Gradients flow through the CVXPYLayers KKT differentiation (Agrawal et al., 2019) all the way back to the TFT encoder. This stage runs 3--5$\times$ slower than Stages 1--2 because the QP backward pass calls the implicit differentiator once per batch item.
+
+The regret loss is our primary Stage 3 objective:
+\begin{equation}
+    \mathcal{L}_\text{regret} = \E\!\left[\max_{\bw \in \mathcal{W}} \bw^\top \bm{r} \;-\; (\bw^*)^\top \bm{r}\right]
+\end{equation}
+where $\bm{r}$ is the realized return vector over horizon $\tau$ and $\mathcal{W}$ is the feasible set defined by constraints C1--C7.
+
+\textbf{Evaluation}: rolling walk-forward backtesting; metrics: Sharpe ratio, maximum drawdown, Calmar ratio; Diebold--Mariano significance tests (1995) against a market-cap-weighted benchmark; regime-specific slices: COVID crash (2020-03), BTC halving period (2021-05), FTX collapse (2022-11).
 
 % ============================================================================
 \section{Summary of Notation}
@@ -319,7 +460,7 @@ $\bar{w}=0.15$, $C_\min^\text{floor}=0.05$, $D_\text{threshold}=0.25$, $L_\text{
 \toprule
 \textbf{Symbol} & \textbf{Shape} & \textbf{Description} \\
 \midrule
-$N$ & scalar & Number of assets (25 training / 53 full spec) \\
+$N$ & scalar & Number of assets (25: 22 crypto + 2 gold-backed + 1 stablecoin) \\
 $T$ & scalar & Lookback window (168 hours) \\
 $\tau$ & scalar & Forecast horizon (24 hours) \\
 $d$ & scalar & Hidden dimension (128) \\
@@ -331,17 +472,70 @@ $S$ & scalar & Number of CVaR scenarios (500) \\
 $D_\text{RF}$ & scalar & Random Fourier feature dim (256) \\
 \midrule
 $\bm{\xi}_t^{(j)}$ & $\R^d$ & Projected modality $j$ at time $t$ \\
-$\bm{e}_i$ & $\R^d$ & TFT temporal summary \\
-$\bm{f}_i$ & $\R^d$ & Fused embedding \\
+$\bm{e}_i$ & $\R^d$ & TFT temporal summary for asset $i$ \\
+$\bm{f}_i$ & $\R^d$ & Cross-modally fused embedding \\
 $\bm{c}_i$ & $\R^d$ & Cross-asset embedding \\
 $\bm{a}_i$ & $\R^d$ & Regime-adapted embedding \\
 $\mu_i$ & $\R$ & Predicted expected return \\
-$\sigma_i^2$ & $\R_{>0}$ & Predictive variance \\
-$\bm{\ell}_i$ & $\R^r$ & Covariance factor \\
-$\delta$ & $[0,1]$ & Defensive intensity \\
-$\bw^*$ & $\R^N$ & Portfolio weights \\
+$\sigma_i^2$ & $\R_{>0}$ & SNGP predictive variance \\
+$\bm{\ell}_i$ & $\R^r$ & Per-asset covariance factor row \\
+$\bm{L}$ & $\R^{N \times r}$ & Stacked covariance factor matrix \\
+$\bm{\Sigma}$ & $\R^{N \times N}$ & Full covariance: $\bm{L}\bm{L}^\top + \diag(\bm{\sigma}^2)$ \\
+$\delta$ & $[0,1]$ & Defensive intensity (our design) \\
+$\bm{\sigma}_{\text{target}}$ & $\R^N$ & Per-asset volatility targets (our design) \\
+$\bw^*$ & $\R^N$ & Optimal portfolio weights \\
 \bottomrule
 \end{tabular}
 \end{center}
+
+% ============================================================================
+\section*{References}
+% ============================================================================
+
+\begin{enumerate}[label={[\arabic*]}, leftmargin=2.5em, itemsep=4pt]
+
+\item Lim, B., Ar{\i}k, S.\"{O}., Loeff, N., Pfister, T. (2021). Temporal Fusion Transformers for interpretable multi-horizon time series forecasting. \textit{International Journal of Forecasting}, 37(4), 1748--1764.
+
+\item Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A.N., Kaiser, \L., Polosukhin, I. (2017). Attention is all you need. \textit{NeurIPS}.
+
+\item Dauphin, Y., Fan, A., Auli, M., Grangier, D. (2017). Language modeling with gated convolutional networks. \textit{ICML}.
+
+\item El-Kulako (2022). CryptoBERT: A pre-trained NLP model for understanding cryptocurrency-related text. HuggingFace Hub, \texttt{ElKulako/cryptobert}.
+
+\item Che, Z., Purushotham, S., Cho, K., Sontag, D., Liu, Y. (2018). Recurrent neural networks for multivariate time series with missing values. \textit{Scientific Reports}, 8(1), 6085.
+
+\item Oreshkin, B.N., Carpov, D., Chapados, N., Bengio, Y. (2020). N-BEATS: Neural basis expansion analysis for interpretable time series forecasting. \textit{ICLR}.
+
+\item Nie, Y., Nguyen, N.H., Sinthong, P., Kalagnanam, J. (2023). A time series is worth 64 words: Long-term forecasting with transformers. \textit{ICLR}.
+
+\item Lu, J., Batra, D., Parikh, D., Lee, S. (2019). ViLBERT: Pretraining task-agnostic visiolinguistic representations for vision-and-language tasks. \textit{NeurIPS}.
+
+\item Wang, X., Ji, H., Shi, C., Wang, B., Ye, Y., Cui, P., Yu, P.S. (2019). Heterogeneous graph attention network. \textit{The Web Conference (WWW)}.
+
+\item Lee, J., Lee, Y., Kim, J., Kosiorek, A., Choi, S., Teh, Y.W. (2019). Set Transformer: A framework for attention-based permutation-invariant neural networks. \textit{ICML}.
+
+\item Kipf, T.N., Welling, M. (2017). Semi-supervised classification with graph convolutional networks. \textit{ICLR}.
+
+\item Ma, J., Zhao, Z., Yi, X., Chen, J., Hong, L., Chi, E.H. (2018). Modeling task relationships in multi-task learning with multi-gate mixture-of-experts. \textit{KDD}.
+
+\item Liu, J.Z., Lin, Z., Padhy, S., Tran, D., Bedrax-Weiss, T., Lakshminarayanan, B. (2020). Simple and principled uncertainty estimation with deterministic deep learning via distance awareness. \textit{NeurIPS}.
+
+\item Miyato, T., Kataoka, T., Koyama, M., Yoshida, Y. (2018). Spectral normalization for generative adversarial networks. \textit{ICLR}.
+
+\item Gal, Y., Ghahramani, Z. (2016). Dropout as a Bayesian approximation: Representing model uncertainty in deep learning. \textit{ICML}.
+
+\item Lakshminarayanan, B., Pritzel, A., Blundell, C. (2017). Simple and scalable predictive uncertainty estimation using deep ensembles. \textit{NeurIPS}.
+
+\item Agrawal, A., Amos, B., Barratt, S., Boyd, S., Diamond, S., Kolter, J.Z. (2019). Differentiable convex optimization layers. \textit{NeurIPS}.
+
+\item Markowitz, H. (1952). Portfolio selection. \textit{The Journal of Finance}, 7(1), 77--91.
+
+\item Rockafellar, R.T., Uryasev, S. (2000). Optimization of conditional value-at-risk. \textit{Journal of Risk}, 2(3), 21--42.
+
+\item Elmachtoub, A.N., Grigas, P. (2022). Smart ``predict, then optimize''. \textit{Management Science}, 68(1), 9--26.
+
+\item Diebold, F.X., Mariano, R.S. (1995). Comparing predictive accuracy. \textit{Journal of Business \& Economic Statistics}, 13(3), 253--263.
+
+\end{enumerate}
 
 \end{document}
